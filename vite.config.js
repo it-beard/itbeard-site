@@ -4,7 +4,7 @@ import { loadAll as loadYamlAll } from 'js-yaml'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { LIBRARY } from './src/data/books.js'
-import { VINYL } from './src/data/site.js'
+import { ANALYTICS_ID, VINYL } from './src/data/site.js'
 
 const ORIGIN = 'https://itbeard.com'
 const root = import.meta.dirname
@@ -31,17 +31,26 @@ const ROUTES = {
   mediakit: { noindex: true },
 }
 
+// Google Analytics (src/lib/analytics.js), while the site has a counter: the tag itself comes
+// from www.googletagmanager.com and sends its numbers to the addresses Google's CSP guide names
+// for Analytics. Inline scripts stay forbidden. With Google Signals or the advertising features
+// switched on in Analytics the tag would also call *.google.com and *.g.doubleclick.net — those
+// would have to be added here, or the browser blocks them without a word.
+const TAG = ANALYTICS_ID ? ' https://www.googletagmanager.com' : ''
+const TAG_IMG = ANALYTICS_ID ? `${TAG} https://*.google-analytics.com` : ''
+const TAG_CONNECT = ANALYTICS_ID ? `${TAG_IMG} https://*.analytics.google.com` : ''
+
 // Nothing on the pages needs more than this: own scripts, Google Fonts, the
-// YouTube embed on /about. It is added at build time only — the dev server
-// relies on inline scripts for hot reload.
+// YouTube embed on /about, the visit counter. It is added at build time only —
+// the dev server relies on inline scripts for hot reload.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self'",
+  `script-src 'self'${TAG}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
-  "img-src 'self' data:",
+  `img-src 'self' data:${TAG_IMG}`,
   'frame-src https://www.youtube-nocookie.com',
-  "connect-src 'self'",
+  `connect-src 'self'${TAG_CONNECT}`,
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",

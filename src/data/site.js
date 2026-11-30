@@ -1,6 +1,12 @@
 // Language-independent site data: URLs, images, addresses.
 // All human-readable text lives in content/*.md.
 
+// Google Analytics: the id from Google's snippet for the site (src/lib/analytics.js). Empty — the
+// site counts nothing, asks nothing about cookies and lets no Google address through its CSP.
+export const ANALYTICS_ID = 'G-2F0C6NYP8Z'
+// Google's own page on what it gets from sites that use its services — «Learn more» in the cookie bar
+export const ANALYTICS_ABOUT_URL = 'https://policies.google.com/technologies/partner-sites'
+
 // `lang` — a single code or an array for multilingual projects
 export const PROJECTS = [
   {

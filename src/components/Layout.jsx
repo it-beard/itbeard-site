@@ -3,6 +3,7 @@ import { Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import NavMenu from './NavMenu'
 import Footer from './Footer'
 import BackToTop from './BackToTop'
+import CookieBar from './CookieBar'
 
 // how far each visited history entry was scrolled, by its key — kept only in memory
 const scrolled = new Map()
@@ -35,6 +36,7 @@ export default function Layout() {
         <Outlet />
       </Suspense>
       <Footer />
+      <CookieBar />
       <BackToTop />
     </>
   )

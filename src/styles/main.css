@@ -2261,6 +2261,89 @@ body.theme-restore #app {
   margin: 3px 0;
 }
 
+/* a button that reads as a link (the footer's «Cookie settings») */
+.link-btn {
+  padding: 0;
+  font: inherit;
+  color: var(--accent-bright);
+  transition: color 0.2s;
+}
+
+.link-btn:hover {
+  color: var(--accent-hover);
+}
+
+/* ===== Cookie bar ===== */
+/* The question about visit statistics. It stands at the very end of the page and sticks to the
+   bottom edge of the screen: it is in sight, yet scrolled to the end the footer is whole and the
+   bar is under it. On a phone the two buttons share the whole row, equally easy to hit. */
+.cookie-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 25;
+  flex-shrink: 0;
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg-deep);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -14px 30px -18px rgba(0, 0, 0, 0.85);
+}
+
+.cookie-bar:focus {
+  outline: none;
+}
+
+.cookie-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+
+.cookie-text {
+  flex: 1 1 300px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.cookie-text a {
+  white-space: nowrap;
+}
+
+.cookie-now {
+  display: block;
+  margin-top: 2px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.cookie-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 10px;
+}
+
+.cookie-actions .btn {
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  .cookie-actions {
+    flex: 1 1 100%;
+  }
+
+  .cookie-actions .btn {
+    flex: 1 1 0;
+  }
+}
+
+/* the floating «Дагары ↑» would lie on the bar's buttons: it waits until the question is answered */
+body:has(.cookie-bar) .back-to-top {
+  display: none;
+}
+
 /* ===== Responsive ===== */
 @media screen and (max-width: 860px) {
   .header-inner {

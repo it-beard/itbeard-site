@@ -27,6 +27,24 @@ Open a file in `content/`:
 - Page body is split by `<!-- be -->` and `<!-- en -->` markers; each language block
   uses regular Markdown with `# Section {#id}` and `## Card {#id}` headings.
 
+## Visit statistics and the cookie question
+
+Visits are counted by Google Analytics; the counter id is `ANALYTICS_ID` in `src/data/site.js`
+(empty — nothing is counted and nothing is asked).
+
+- The Google tag keeps cookies in the browser. In the EU, the rest of the EEA (Iceland, Liechtenstein,
+  Norway) and the UK that needs consent: there a bar at the bottom asks first, with two equal buttons,
+  and the tag is not on the page until the visitor allows it. Elsewhere the statistics start at once.
+- The site has no backend, so where a visitor is it tells by the time zone of the device
+  (`consentNeeded` in `src/lib/consent.js`, with the list of zones). No zone or UTC — it asks.
+  It is an approximation.
+- The answer is kept in `localStorage` (`siteAnalytics`). «Cookie settings» in the footer reopens the
+  bar for anyone; switching the statistics off removes Google's cookies and reloads the page.
+- Only on `itbeard.com` itself: a local run, the tests and previews count nothing and show no bar.
+- `index.html` has no Google snippet: the CSP forbids inline scripts, so `src/lib/analytics.js` runs
+  the same lines and adds the tag. The Google addresses it needs are allowed in `vite.config.js`;
+  with Google Signals or advertising features on, more would have to be added there.
+
 ## Run locally
 
 ```

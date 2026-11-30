@@ -81,4 +81,15 @@ footer:
     be: "На сайце выкарыстоўваецца **ракаўская дзеясловіца** 😎"
     en: ""
   language: { be: Мова сайта, en: Site language }
+cookies:
+  title: { be: Файлы cookie, en: Cookies }
+  text:
+    be: "Можна палічыць ваш візіт праз Google Analytics? Для гэтага ён захоўвае ў браўзеры файлы cookie."
+    en: "May I count your visit with Google Analytics? To do that, it stores cookies in your browser."
+  more: { be: Падрабязьней, en: Learn more }
+  allow: { be: Дазволіць, en: Allow }
+  decline: { be: Ня трэба, en: No thanks }
+  nowOn: { be: "Цяпер: дазволена.", en: "Currently: allowed." }
+  nowOff: { be: "Цяпер: не дазволена.", en: "Currently: not allowed." }
+  settings: { be: Налады cookie, en: Cookie settings }
 ---

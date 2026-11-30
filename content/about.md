@@ -356,6 +356,12 @@ interviews:
       en: |
         From time to time I also give text interviews to Belarusian media — here are some of them:
     items:
+      - date: "29.11.2026"
+        outlet: { be: Польскае радыё, en: Polskie Radio }
+        url: https://www.polskieradio.pl/396/7811/Artykul/3757482,%D0%B4%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%87%D1%8B%D0%BA-%D1%88%D1%96-%D1%88%D1%82%D1%83%D1%87%D0%BD%D1%8B-%D1%96%D0%BD%D1%82%D1%8D%D0%BB%D0%B5%D0%BA%D1%82-%D0%B4%D1%80%D1%8D%D0%BD%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D0%B1%D1%96%D1%80%D0%B0%D0%B5%D1%86%D1%86%D0%B0-%D1%9E-%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96%D0%BC-%D0%BA%D0%B0%D0%BD%D1%82%D1%8D%D0%BA%D1%81%D1%86%D0%B5
+        title:
+          be: "Даследчык ШІ: Штучны інтэлект дрэнна разбіраецца ў беларускім кантэксце"
+          en: "AI researcher: artificial intelligence has a poor grasp of the Belarusian context"
       - date: "22.07.2026"
         outlet: DZPK
         url: https://dzpk.io/pa-rukakh-buduts-bits-nie-claude-a-tsiabie-gutarym-s-aitsibaradoi-iak-ai-mianiaie-nashaie-zhytstsio-i-pratsu-chastka-1/

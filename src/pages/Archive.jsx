@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useLang } from '../lib/LangContext'
-import { getPage, getSection, mdInline, plural } from '../lib/content'
+import { getPage, getSection, langsOf, mdInline, plural } from '../lib/content'
 import { useTitle } from '../lib/useTitle'
 import Md from '../lib/Md'
 import Ornament from '../components/Ornament'
@@ -13,9 +13,6 @@ function formatDuration(years, labels) {
 }
 
 const NOW = new Date().getFullYear()
-
-// `lang` is a single code or an array for multilingual projects
-const langsOf = (p) => (Array.isArray(p.lang) ? p.lang : p.lang ? [p.lang] : [])
 
 export default function Archive() {
   const { lang } = useLang()
@@ -119,18 +116,20 @@ export default function Archive() {
                   <img src={p.image} alt="" loading="lazy" />
                   <div className="card-title">
                     <h3 dangerouslySetInnerHTML={{ __html: mdInline(card.title) }} />
-                    <span className="range-chip" title={shared.labels.sinceHint}>
-                      {shared.labels.since} {p.started}
-                    </span>
-                    {langsOf(p).map((code) => (
-                      <span
-                        key={code}
-                        className="badge badge-static badge-lang"
-                        title={`${shared.labels.langHint}: ${shared.labels.langNames[code]}`}
-                      >
-                        {shared.labels.langCodes[code]}
+                    <div className="card-chips">
+                      <span className="range-chip" title={shared.labels.sinceHint}>
+                        {shared.labels.since} {p.started}
                       </span>
-                    ))}
+                      {langsOf(p).map((code) => (
+                        <span
+                          key={code}
+                          className="badge badge-static badge-lang"
+                          title={`${shared.labels.langHint}: ${shared.labels.langNames[code]}`}
+                        >
+                          {shared.labels.langCodes[code]}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
                 <Md className="card-body prose" html={card.html} />

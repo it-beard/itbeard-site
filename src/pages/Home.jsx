@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLang } from '../lib/LangContext'
-import { getPage, getSection, mdInline, mdText, plural, startYear, startTooltip } from '../lib/content'
+import { getPage, getSection, langsOf, mdInline, mdText, plural, startYear, startTooltip } from '../lib/content'
 import { useTitle } from '../lib/useTitle'
 import Md from '../lib/Md'
 import Ornament from '../components/Ornament'
@@ -93,14 +93,15 @@ export default function Home() {
                         {shared.labels.commercial}
                       </span>
                     )}
-                    {p.lang && (
+                    {langsOf(p).map((code) => (
                       <span
+                        key={code}
                         className="badge badge-static badge-lang"
-                        title={`${shared.labels.langHint}: ${shared.labels.langNames[p.lang]}`}
+                        title={`${shared.labels.langHint}: ${shared.labels.langNames[code]}`}
                       >
-                        {shared.labels.langCodes[p.lang]}
+                        {shared.labels.langCodes[code]}
                       </span>
-                    )}
+                    ))}
                   </div>
                 </div>
               </div>

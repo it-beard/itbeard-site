@@ -916,9 +916,12 @@ body.theme-restore #app {
   background: var(--bg-raised);
 }
 
-/* badge placed in normal flow (card foot) instead of a corner */
+/* badge placed in normal flow (card foot) instead of a corner; the corner offsets are reset too:
+   in a linked card a badge with a hint is position:relative, and they would shift it */
 .badge.badge-static {
   position: static;
+  top: auto;
+  right: auto;
   background: var(--bg-raised);
 }
 
@@ -970,12 +973,21 @@ body.theme-restore #app {
   min-width: 0;
 }
 
+/* start-year chip and language badges under the title: one row; a badge that does not fit
+   wraps to the next line flush with the chip */
+.card-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
 /* quiet start-date chip — the status accent lives in the card foot */
 .range-chip {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-top: 6px;
   padding: 2px 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -983,12 +995,6 @@ body.theme-restore #app {
   color: var(--muted);
   font-size: 12.5px;
   font-weight: 600;
-}
-
-/* language badge sits right after the start-year chip */
-.card-title .badge-lang {
-  margin-top: 6px;
-  margin-left: 6px;
 }
 
 .card-archived .card-body {

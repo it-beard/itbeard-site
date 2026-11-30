@@ -99,6 +99,12 @@ filters:
 
 Спроба размаўляць з сусьветнай аўдыторыяй наўпрост; часам там нешта зьяўляецца.
 
+## #formananova {#formananova}
+
+**«Фітнес-адвэнт #formananova»** — сьнежаньскі выклік, які мы ладзім разам з Эміліяй Гаўрус: з 1 па 31 сьнежня трэба набраць ня менш за 21 дзень актыўнасьці, па 30 хвілін руху ў кожным.
+
+На сайце — асабісты каляндар, лідарборд зь літаратурнымі імёнамі і акенцы зь невялікімі заданьнямі на добрую справу, а ў канцы — розыгрыш падарункаў. Праект валанцёрскі і некамерцыйны.
+
 ## Imbalanced Dialogues {#imbalanced-dialogues}
 
 **«Imbalanced Dialogues»** — наш з жонкай Лесяй YouTube-канал дыялогаў: сям'я, здароўе, тэхналогіі і ўсё, што нас чапляе.
@@ -276,6 +282,12 @@ The site has no database, runs entirely in the browser and collects nothing. The
 **«Lex Kartynnik»** — my English-language YouTube channel about science, programming and AI.
 
 An attempt to talk to a global audience directly; something appears there occasionally.
+
+## #formananova {#formananova}
+
+**«Fitness Advent #formananova»** — a December challenge that Emiliya Gawrus and I run together: between December 1 and 31 you need to collect at least 21 active days, each with 30 minutes of movement or more.
+
+The site has a personal calendar, a leaderboard under literary names, and little windows with small good-deed tasks; at the end comes a prize draw. The project is volunteer-run and non-commercial.
 
 ## Imbalanced Dialogues {#imbalanced-dialogues}
 

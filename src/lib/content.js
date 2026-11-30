@@ -37,6 +37,9 @@ export function plural(n, forms) {
   return forms.many
 }
 
+// A project's languages as a list: `lang` is a single code or an array for multilingual projects.
+export const langsOf = (p) => (Array.isArray(p.lang) ? p.lang : p.lang ? [p.lang] : [])
+
 // Extract the four-digit year from a start value (ISO date or bare year).
 export function startYear(value) {
   const m = /^(\d{4})/.exec(String(value ?? ''))

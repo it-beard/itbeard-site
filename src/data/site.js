@@ -1,6 +1,7 @@
 // Language-independent site data: URLs, images, addresses.
 // All human-readable text lives in content/*.md.
 
+// `lang` — a single code or an array for multilingual projects
 export const PROJECTS = [
   {
     id: 'ciomnylos',
@@ -29,7 +30,7 @@ export const PROJECTS = [
     image: '/images/evocode.webp',
     commercial: true,
     started: 2024,
-    lang: 'ru',
+    lang: ['ru', 'be'],
   },
   {
     id: 'setivir',
@@ -85,6 +86,15 @@ export const ARCHIVE_PROJECTS = [
     url: 'https://www.youtube.com/channel/UCrdwRUaU3ieEf8UkSTzwT7Q',
     lang: 'en',
     types: ['video'],
+  },
+  {
+    id: 'formananova',
+    image: '/images/formananova-logo.svg',
+    started: 2026,
+    dormant: true,
+    url: 'https://formananova.itbeard.com/',
+    lang: ['be', 'pl', 'en'],
+    types: ['community', 'code'],
   },
   {
     id: 'slam-timer',

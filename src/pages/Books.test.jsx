@@ -590,10 +590,13 @@ describe('books page: library', () => {
     const spine = spines().find((el) => /Беларуская думка/.test(el.textContent))
     expect(within(spine).getByText('бел · пол')).toBeInTheDocument()
 
-    // the Polish chip counts the bilingual Belarusian books together with the one Polish edition
+    // the Polish chip counts the bilingual Belarusian books together with the Polish editions
     const polish = LIBRARY.filter((b) => langsOf(b).includes('pl'))
     expect(polish.some((b) => b.lang === 'be')).toBe(true)
-    expect(polish.filter((b) => b.lang === 'pl').map((b) => b.id)).toEqual(['niaklajeu-sam'])
+    expect(polish.filter((b) => b.lang === 'pl').map((b) => b.id)).toEqual([
+      'niaklajeu-sam',
+      'shyla-jestesmy-waszymi-nowymi-sasiadami',
+    ])
     await user.click(chip('Польская'))
     expect(spines()).toHaveLength(polish.length)
     await user.click(spines().find((el) => /Беларуская думка/.test(el.textContent)))

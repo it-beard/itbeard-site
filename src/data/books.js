@@ -395,6 +395,8 @@ const LIBRARY_FACTS = {
   'cviatajeva-vybranaja-liryka': { year: 2021, publisher: 'Зміцер Колас', city: 'Мінск', translator: 'Лявон Баршчэўскі', isbn: '978-985-23-0150-3', pages: 108, cover: true },
   'kachanouski-vybranaje': { year: 2017, publisher: 'Зміцер Колас', city: 'Мінск', translator: 'Лявон Баршчэўскі, Андрэй Хадановіч', isbn: '978-985-7164-45-5', pages: 104, printRun: 300, cover: true },
   'pashkievich-ciasliar-voli': { year: 2025, publisher: 'Выдавец Цымбераў Р. М.', city: 'Мінск', isbn: '978-985-7334-32-2', pages: 212, cover: true },
+  'shyla-jestesmy-waszymi-nowymi-sasiadami': { year: 2026, publisher: 'wydanie autorskie', pages: 271, cover: true },
+  'hamilton-pandoras-star': { year: 2022, publisher: 'Фантастика Книжный Клуб', city: 'Санкт-Петербург', translator: 'Ирина Савельева', isbn: '978-5-91878-585-0', pages: 752, printRun: 2000, cover: true },
 }
 
 // Bilingual and trilingual editions: the languages a book carries besides its main one.
@@ -517,6 +519,7 @@ const ADDED = {
     'kachanouski-vybranaje',
   ],
   '2026-11-18': ['pashkievich-ciasliar-voli'],
+  '2026-12-08': ['shyla-jestesmy-waszymi-nowymi-sasiadami', 'hamilton-pandoras-star'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -783,6 +786,8 @@ const BOOKS = [
   book('cviatajeva-vybranaja-liryka', 'Марына Цвятаева', 'Выбраная лірыка', 'be', 'poetry', '#c7177f', '#ffffff', 1),
   book('kachanouski-vybranaje', 'Ян Каханоўскі', 'Выбранае', 'be', 'poetry', '#7a2a8c', '#ffffff', 1),
   book('pashkievich-ciasliar-voli', 'Алесь Пашкевіч', 'Цясляр волі', 'be', ['nonfic', 'history'], '#141414', '#d5a51b'),
+  book('shyla-jestesmy-waszymi-nowymi-sasiadami', 'Ivan Shyla', 'Jesteśmy waszymi nowymi sąsiadami', 'pl', ['nonfic', 'history'], '#262728', '#f2f2f0'),
+  book('hamilton-pandoras-star', 'Питер Гамильтон', 'Звезда Пандоры', 'ru', 'sf', '#2f7f95', '#ffffff', 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

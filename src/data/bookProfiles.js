@@ -1466,5 +1466,20 @@ export const PROFILES = {
     form: 'nonfiction',
     aka: ['Пашкевіч', 'Аляксандр Пашкевіч', 'Пашкевич', 'Алесь Пашкевич', 'Александр Пашкевич', 'Paškievič', 'Aleś Paškievič', 'Pashkevich', 'Ales Pashkevich', 'Гарун', 'Алесь Гарун', 'Алеся Гаруна', 'Harun', 'Aleś Harun', 'Ales Harun', 'Прушынскі', 'Аляксандр Прушынскі', 'Прушинский', 'Prušynski', 'Prushynski', 'Кніга пра Алеся Гаруна', 'Цясьляр волі', 'Цесляр волі', 'Плотник воли', 'Carpenter of Freedom', 'цясляр', 'сталяр', 'Матчын дар', 'Мае Коляды', 'Сібір', 'Іркуцк', 'высылка', 'ссылка', 'этап', 'рэвалюцыянер', 'адраджэнец', 'адраджэнцы', 'Кальварыя', 'Лошыца', 'Каралішчавічы', 'Цымбераў', 'Раман Цымбераў'],
   },
+  'shyla-jestesmy-waszymi-nowymi-sasiadami': {
+    genre: ['essay'],
+    themes: ['belarus', 'poland', 'exile', 'protests-2020', 'politics', 'history', 'gdl', 'bnr'],
+    mood: ['thoughtful'],
+    form: 'handbook',
+    aka: ['Шыла', 'Іван Шыла', 'Шила', 'Иван Шила', 'Shyla', 'Ivan Shyla', 'Iwan Shyla', 'Szyła', 'Мы вашы новыя суседзі', 'Мы ваши новые соседи', 'We are your new neighbours', 'суседзі', 'нашы суседзі', 'Kim jesteśmy, dlaczego przyjechaliśmy i kiedy wyjedziemy', 'Przewodnik', 'даведнік', 'беларусы ў Польшчы', 'Białorusini', 'Białorusini w Polsce', 'палякі', 'Лукашэнка', 'Łukaszenka', 'Карта паляка', 'Karta Polaka', 'Тэраспаль', 'Terespol', 'мяжа', 'праграма Каліноўскага', 'карта побыту', 'Малады фронт', 'Молодой фронт', 'Салігорск', 'Amazon', 'print on demand', 'Кошкі', 'Пашкоўшчына', 'Бельск-Падляшскі', 'Bielsk Podlaski'],
+  },
+  'hamilton-pandoras-star': {
+    genre: ['space-opera', 'science-fiction'],
+    themes: ['space', 'far-future', 'aliens'],
+    mood: ['epic', 'tense'],
+    form: 'novel',
+    original: "Peter F. Hamilton. Pandora's Star",
+    aka: ['Гамільтан', 'Гамілтан', 'Гамилтон', 'Hamilton', 'Peter F. Hamilton', 'Пітэр Гамільтан', 'Зорка Пандоры', 'Пандора', 'Содружество', 'Садружнасьць', 'Садружнасць', 'Commonwealth Saga', 'Сага о Содружестве', 'чарвяточыны', 'червоточины', 'кротовые норы', 'wormholes', 'Best Science Fiction', 'Фантастика Книжный Клуб', 'Савельева', 'Ирина Савельева', 'Плутахин'],
+  },
 
 }

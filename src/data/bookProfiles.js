@@ -1481,5 +1481,19 @@ export const PROFILES = {
     original: "Peter F. Hamilton. Pandora's Star",
     aka: ['Гамільтан', 'Гамілтан', 'Гамилтон', 'Hamilton', 'Peter F. Hamilton', 'Пітэр Гамільтан', 'Зорка Пандоры', 'Пандора', 'Содружество', 'Садружнасьць', 'Садружнасць', 'Commonwealth Saga', 'Сага о Содружестве', 'чарвяточыны', 'червоточины', 'кротовые норы', 'wormholes', 'Best Science Fiction', 'Фантастика Книжный Клуб', 'Савельева', 'Ирина Савельева', 'Плутахин'],
   },
+  'slizh-kultura-seksualnych-stasunkau': {
+    genre: ['academic'],
+    themes: ['gdl', 'history', 'love', 'family', 'nobility', 'women'],
+    mood: ['thoughtful'],
+    form: 'nonfiction',
+    aka: ['Сліж', 'Наталля Сліж', 'Слиж', 'Наталья Слиж', 'Slizh', 'Natallia Slizh', 'Sliž', 'Natalla Sliž', 'Культура сексуальных отношений в Великом Княжестве Литовском', 'секс', 'сэкс', 'секс у ВКЛ', 'сексуальнасьць', 'сексуальнасць', 'сэксуальных стасункаў', 'sex', 'sexuality', 'шлюб', 'здрада', 'развод', 'пазашлюбныя стасункі', 'прастытуцыя', 'цела', 'гігіена', 'Шлюбныя і пазашлюбныя стасункі шляхты', 'Бранзіна', 'Бронзино', 'Bronzino', 'Тэхналогія'],
+  },
+  'bahdanovich-vybranaje': {
+    genre: ['lyric-poetry', 'classic', 'art-album'],
+    themes: ['nature', 'love', 'death', 'belarus', 'art'],
+    mood: ['lyrical', 'thoughtful'],
+    form: 'poems',
+    aka: ['Багдановіч', 'Максім Багдановіч', 'Богданович', 'Максим Богданович', 'Bahdanovič', 'Maksim Bahdanovič', 'Bahdanovich', 'Maksim Bahdanovich', 'вершы Багдановіча', 'Избранное', 'Selected poems', 'санет', 'рандо', 'трыялет', 'Завіруха', 'Срэбныя змеі', 'Над возерам', 'Давыдава', 'Юлія Давыдава', 'Юлия Давыдова', 'Davydova', 'Папуры', 'Попурри'],
+  },
 
 }

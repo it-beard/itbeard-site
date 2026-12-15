@@ -94,6 +94,14 @@ describe('vinyl page', () => {
     expect(screen.getByRole('heading', { level: 2, name: /Мая калекцыя/ })).toHaveTextContent(`(${VINYL.length})`)
   })
 
+  it('names the turntable in the intro, in both languages', () => {
+    for (const lang of ['be', 'en']) {
+      show(lang)
+      expect(screen.getByText(/Audio-Technica AT-LPW50BTRW/)).toBeInTheDocument()
+      cleanup()
+    }
+  })
+
   it('labels each sleeve with its artist and title', () => {
     show()
     const first = sleeves()[0]
@@ -138,13 +146,14 @@ describe('vinyl page', () => {
     expect(at('James Brown')).toBeLessThan(at('MEUTE'))
     expect(at('Pink Floyd')).toBeLessThan(at('The Prodigy'))
     expect(at('The Prodigy')).toBeLessThan(at('Maurice Ravel · Leonard Bernstein'))
+    expect(at('Maurice Ravel · Leonard Bernstein')).toBeLessThan(at('Frank Sinatra'))
     // the three Pink Floyd sleeves stand together, albums A to Z
     const floyd = titlesShown().filter((_, i) => artistsShown()[i] === 'Pink Floyd')
     expect(floyd).toEqual([...floyd].sort((a, b) => compareText(a, b, 'be')))
 
     await user.click(option('Па гурце'))
     expect(option('Па гурце')).toHaveAccessibleName('Па гурце: ад Я да А')
-    expect(artistsShown()[0]).toBe('Maurice Ravel · Leonard Bernstein')
+    expect(artistsShown()[0]).toBe('Frank Sinatra')
     expect(artistsShown().at(-1)).toBe('Лявон Вольскі')
     // the albums of one artist keep their order even when the shelf is turned around
     expect(titlesShown().filter((_, i) => artistsShown()[i] === 'Pink Floyd')).toEqual(floyd)
@@ -165,14 +174,21 @@ describe('vinyl page', () => {
     expect(added).toHaveAccessibleName('Па навізьне: спачатку нядаўна дададзеныя')
     expect(option('Па годзе')).toHaveAttribute('aria-pressed', 'false')
     expect(nonDecreasing([...addedShown()].reverse())).toBe(true)
-    // the latest arrival leads; the two records of one day keep the year order, and the lone arrival of the week before follows
-    expect(titlesShown().slice(0, 4)).toEqual(['Žyvie Rock-n-roll!', 'Number Ones', 'The Singles', 'The Fat of the Land'])
+    // the latest day leads; the records of one day keep the year order
+    expect(titlesShown().slice(0, 6)).toEqual([
+      'Mezzanine',
+      'Ultimate Christmas',
+      'Žyvie Rock-n-roll!',
+      'Number Ones',
+      'The Singles',
+      'The Fat of the Land',
+    ])
 
     await user.click(added)
     expect(added).toHaveAccessibleName('Па навізьне: спачатку даўнія')
     expect(nonDecreasing(addedShown())).toBe(true)
     expect(titlesShown()[0]).toBe(oldest.title)
-    expect(titlesShown().at(-1)).toBe('Žyvie Rock-n-roll!')
+    expect(titlesShown().at(-1)).toBe('Ultimate Christmas')
   })
 
   it('sorts the English page by the transliterated names it shows', async () => {

@@ -510,6 +510,14 @@ const RECORDS = [
     tags: ['electro'],
   },
   {
+    id: 'massive-attack-mezzanine',
+    artist: 'Massive Attack',
+    title: 'Mezzanine',
+    year: 1998,
+    label: 'Virgin',
+    tags: ['electro'],
+  },
+  {
     id: 'michael-jackson-number-ones',
     artist: 'Michael Jackson',
     person: true,
@@ -558,6 +566,15 @@ const RECORDS = [
     tags: ['rock'],
   },
   {
+    id: 'frank-sinatra-ultimate-christmas',
+    artist: 'Frank Sinatra',
+    person: true,
+    title: 'Ultimate Christmas',
+    year: 2017,
+    label: 'Capitol',
+    tags: ['jazz'],
+  },
+  {
     id: 'james-brown-collected',
     artist: 'James Brown',
     person: true,
@@ -591,6 +608,7 @@ const ADDED = {
   '2026-09-28': ['prodigy-fat-of-the-land'],
   '2026-10-19': ['michael-jackson-number-ones', 'phil-collins-the-singles'],
   '2026-11-16': ['biaz-nazvy-zyvie-rock-n-roll'],
+  '2026-12-15': ['massive-attack-mezzanine', 'frank-sinatra-ultimate-christmas'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 

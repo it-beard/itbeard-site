@@ -37,6 +37,7 @@ filters:
   rock: { be: Рок, en: Rock }
   classic: { be: Класіка, en: Classical }
   funk: { be: Соўл і фанк, en: Soul & funk }
+  jazz: { be: Джаз і свінг, en: Jazz & swing }
   electro: { be: Электроніка, en: Electronic }
   kids: { be: Дзіцячае, en: For kids }
 labels:
@@ -68,6 +69,8 @@ artists:
 # Мае кружэлкі {#intro}
 
 Тут дзьве паліцы: кружэлкі, што ўжо стаяць дома каля прайгравальніка, і тыя, якія я шукаю.
+
+Прайгравальнік у мяне — Audio-Technica AT-LPW50BTRW: карычневы, пад палісандр, з рамянным прывадам і Bluetooth.
 
 # Шукаю {#wanted}
 
@@ -107,6 +110,10 @@ artists:
 
 Трэці альбом The Prodigy, які ў 1997-м узначаліў чарты і ў Брытаніі, і ў ЗША: «Firestarter», «Breathe», «Smack My Bitch Up» — біг-біт, што выйшаў з рэйваў на стадыёны. На вокладцы — чырвоны краб з узьнятымі клюшнямі. Падвойная плыта на XL Recordings.
 
+## Massive Attack — Mezzanine {#massive-attack-mezzanine}
+
+Трэці альбом Massive Attack, дзе брыстальскі трып-хоп пацямнеў і аброс гітарамі: «Angel», «Risingson» і «Teardrop» з голасам Элізабет Фрэйзер з Cocteau Twins — той самы, што пазьней стаў застаўкай «Доктара Хаўса». На вокладцы — чорны жук-рагач: Нік Найт здымаў яго ў лонданскім Музеі натуральнай гісторыі і склаў зь некалькіх кадраў. Падвойная плыта.
+
 ## Michael Jackson — Number Ones {#michael-jackson-number-ones}
 
 Васямнаццаць найбуйнейшых хітоў Майкла Джэксана — ад «Don't Stop 'Til You Get Enough» і «Billie Jean» да «You Rock My World». Зборнік 2003 году, які на вініле выйшаў упершыню толькі ў 2026-м — падвойнай плытой у канверце-разгортцы. На вокладцы — Джэксан у зіхоткім пінжаку, замерлы ў скачку на белым фоне.
@@ -131,6 +138,10 @@ artists:
 
 Дзевятнаццаць сінглаў з сольнай кар'еры Філа Колінза — ад «In the Air Tonight» да «(Love Is Like A) Heatwave», з «Easy Lover» і «Another Day in Paradise» паміж імі. Абмежаванае выданьне да 75-годзьдзя Колінза: дзьве празрыстыя плыты, бірузовая і малінавая, у канверце з графіці на цаглянай сьцяне.
 
+## Frank Sinatra — Ultimate Christmas {#frank-sinatra-ultimate-christmas}
+
+Дваццаць калядных песень Фрэнка Сінатры на дзьвюх плытах — ад «White Christmas» і «Jingle Bells» да «Silent Night». «The Twelve Days of Christmas» ён сьпявае разам зь дзецьмі: Нэнсі, Цінай і Фрэнкам-малодшым. На вокладцы — Сінатра ў капелюшы на чырвоным фоне, а замест кропкі над «i» ў ягоным прозьвішчы — залатая сьняжынка.
+
 ## James Brown — Collected {#james-brown-collected}
 
 Анталогія хроснага бацькі соўлу на двух дысках: ад раньніх запісаў з The Famous Flames да фанку, зь якога вырас увесь астатні сьвет.
@@ -148,6 +159,8 @@ artists:
 # My vinyl {#intro}
 
 Two shelves live here: the records already standing next to the turntable, and the ones I am looking for.
+
+The turntable is an Audio-Technica AT-LPW50BTRW: belt-driven, with a brown rosewood finish and Bluetooth.
 
 # Wanted {#wanted}
 
@@ -187,6 +200,10 @@ A double rock opera about the wall a person builds around themselves, one brick 
 
 The Prodigy's third album, which went to number one in both Britain and the United States in 1997: «Firestarter», «Breathe» and «Smack My Bitch Up» — big beat that walked out of the raves onto stadium stages. A red crab with its claws raised on the sleeve. A double LP on XL Recordings.
 
+## Massive Attack — Mezzanine {#massive-attack-mezzanine}
+
+Massive Attack's third album, where Bristol trip-hop turned darker and grew guitars: «Angel», «Risingson» and «Teardrop», sung by Elizabeth Fraser of Cocteau Twins and later the theme of «House». The black stag beetle on the sleeve was photographed by Nick Knight at London's Natural History Museum and pieced together from several shots. A double LP.
+
 ## Michael Jackson — Number Ones {#michael-jackson-number-ones}
 
 Eighteen of Michael Jackson's biggest hits, from «Don't Stop 'Til You Get Enough» and «Billie Jean» to «You Rock My World». The 2003 compilation reached vinyl only in 2026, as a double LP in a gatefold sleeve. On the cover, Jackson in a sequinned jacket, frozen mid-jump against white.
@@ -210,6 +227,10 @@ Volski's solo album: a wry textbook of Belarusian social studies, set to music.
 ## Phil Collins — The Singles {#phil-collins-the-singles}
 
 Nineteen singles from Phil Collins's solo years, from «In the Air Tonight» to «(Love Is Like A) Heatwave», with «Easy Lover» and «Another Day in Paradise» in between. A limited edition for his 75th birthday: two transparent discs, petrol and magenta, in a sleeve of graffiti sprayed on a brick wall.
+
+## Frank Sinatra — Ultimate Christmas {#frank-sinatra-ultimate-christmas}
+
+Twenty Christmas songs by Frank Sinatra on two discs, from «White Christmas» and «Jingle Bells» to «Silent Night». On «The Twelve Days of Christmas» his children Nancy, Tina and Frank Jr. sing along. On the sleeve, Sinatra in a fedora against red, with a golden snowflake for the dot over the «i» in his name.
 
 ## James Brown — Collected {#james-brown-collected}
 

@@ -182,6 +182,15 @@ export const WANTED = [
     isbn: '978-985-7372-06-5',
     url: 'https://oz.by/books/more101500836.html',
   },
+  {
+    id: 'bahdanovich-vianok',
+    title: 'Вянок',
+    subtitle: 'Факсімільнае выданне',
+    year: 2025,
+    pages: 122,
+    isbn: '978-985-90612-9-5',
+    url: 'https://kniganosha.by/catalog/vyanok_faksimilnae_vydanne_135_gadou_z_dnya_naradjennya_paeta',
+  },
 ]
   .map((b) => ({ ...b, image: `/images/books/${b.id}.webp` }))
   .reverse()

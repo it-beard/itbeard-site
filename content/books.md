@@ -591,6 +591,9 @@ details:
   krama-cudau-be:
     author: { be: '«Шуфлядка пісьменьніка»', en: 'Shufliadka Pismennika' }
     publisher: { be: '«OZ», Мінск', en: 'OZ, Minsk' }
+  bahdanovich-vianok:
+    author: { be: Максім Багдановіч, en: Maksim Bahdanovich }
+    publisher: { be: '«Капітал Прынт», Мінск', en: 'Kapital Print, Minsk' }
 ---
 
 <!-- be -->
@@ -685,6 +688,10 @@ details:
 
 Тая самая «Крама Цудаў», толькі нарэшце па-беларуску. Расейскамоўнае выданьне зь беларускай назвай на маёй паліцы ўжо стаіць, а шукаю пераклад. Кнігарня з аранжавай шыльдай адчыняе дзьверы далёка ня кожнаму, таямнічы Загадчык за прылаўкам гандлюе цудамі, і за кожны трэба заплаціць. Дзесяць гісторыяў са скразным сюжэтам цяпер завуцца так: «Пралог. Нараджэнне цуду» Кацярыны Стрынгель, «Цуд № 86. Сакавіцкія гілі» Алега Савошчыка, «Цуд № 24. Ліст для таты» Ганны Асокінай, «Цуд № 1. Цень звера» Алёны Кучынскай. Укладальніцы — Кацярына Стрынгель, Ніка Айкан і Алёна Кучынская, вокладка Ганны Дзюкавай (Batori), ілюстрацыі Натальлі Дзінер. Вокладка тут іншая, чым у расейскамоўнага выданьня: на чорным тле кляновае лісьце, гілі і сьвечка на стосе кніг, а на карэньчыках — імёны ўсіх дзесяці аўтараў. Сумесны праект кнігарні OZ і «Шуфлядкі», выйшаў у 2026 годзе ў цьвёрдай вокладцы.
 
+## Вянок {#bahdanovich-vianok}
+
+Факсіміле адзінага зборніка, які Максім Багдановіч пасьпеў убачыць надрукаваным. Арыгінал зрабілі ў віленскай друкарні Марціна Кухты накладам 2000 асобнікаў: на тытуле стаіць 1913 год, хоць выйшла кніга, верагодна, ужо на пачатку 1914-га. У ёй 92 вершы і дзьве паэмы. Дасьледчыкам сёньня вядомыя 42 ацалелыя асобнікі, таму найпрасьцей пагартаць той самы «Вянок» у перавыданьні. Першае факсіміле, 1985 году, разышлося амаль адразу, хоць надрукавалі яго 10 тысяч. Гэтае выпусьціў «Капітал Прынт» у 2025-м пры падтрымцы кампаніі «ЛОДЭ» і крамы «Акадэмічная кніга»; прэзентацыя прайшла ў чэрвені ў Літаратурным музеі Багдановіча ў Мінску. На вокладцы — вянок з калючых сьцяблоў з чырвоным бантам, а прозьвішча паэта стаіць як у арыгінале: «Богдановіч». Кніжка невялікая, 14,5 × 20 см, у мяккай вокладцы.
+
 # Мая бібліятэка {#library}
 
 <!-- en -->
@@ -778,6 +785,10 @@ Another mystical collection by the Belarusian speculative-fiction society "Shufl
 ## The Shop of Miracles {#krama-cudau-be}
 
 The same «Крама Цудаў», only in Belarusian at last. The Russian-language edition with the Belarusian title already stands on my shelf; it is the translation I am looking for. A bookshop with an orange sign opens its doors to very few, the mysterious Manager behind the counter deals in miracles, and each one has its price. The ten stories with one plot running through them now carry Belarusian titles: "Prologue. The Birth of a Miracle" by Ekaterina Stringel, "Miracle No. 86. March Bullfinches" by Oleg Savoshchik, "Miracle No. 24. A Letter for Dad" by Anna Osokina, "Miracle No. 1. The Shadow of the Beast" by Alena Kuchinskaya. Compiled by Ekaterina Stringel, Nika Aikon and Alena Kuchinskaya; cover by Anna Dyukova (Batori), illustrations by Natalia Diner. The cover differs from the Russian-language edition: maple leaves, bullfinches and a candle on a stack of books against black, with the names of all ten authors on the spines. A joint project of the OZ bookshop and Shufliadka, published in 2026 in hardcover.
+
+## The Wreath {#bahdanovich-vianok}
+
+A facsimile of the only collection Maksim Bahdanovich lived to see in print. The original was made at Martin Kukhta's printing house in Vilnius in a run of 2,000 copies: the title page says 1913, though the book probably came out in early 1914. It holds 92 short poems and two long ones. Researchers know of 42 surviving copies today, so the easiest way to leaf through that very "Wreath" is a reprint. The first facsimile, of 1985, sold out almost at once, even with 10,000 copies printed. This one was published by Kapital Print in 2025 with the support of the company LODE and the Akademichnaya Kniga bookshop, and launched in June at the Bahdanovich Literary Museum in Minsk. The cover is a wreath of thorny stems tied with a red bow, and the poet's surname is spelled as in the original: "Богдановіч". A small paperback, 14.5 × 20 cm.
 
 # My library {#library}
 

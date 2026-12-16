@@ -408,6 +408,7 @@ const LIBRARY_FACTS = {
   'hamilton-pandoras-star': { year: 2022, publisher: 'Фантастика Книжный Клуб', city: 'Санкт-Петербург', translator: 'Ирина Савельева', isbn: '978-5-91878-585-0', pages: 752, printRun: 2000, cover: true },
   'slizh-kultura-seksualnych-stasunkau': { year: 2019, publisher: 'Тэхналогія', city: 'Мінск', isbn: '978-985-458-301-3', pages: 231, cover: true },
   'bahdanovich-vybranaje': { year: 2025, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-5855-7', pages: 56, printRun: 1750, cover: true },
+  'pavlov-lunnaja-raduga': { year: 2025, publisher: 'АСТ, Астрель-СПб', city: 'Москва', isbn: '978-5-17-172941-7', pages: 704, printRun: 2000, cover: true },
 }
 
 // Bilingual and trilingual editions: the languages a book carries besides its main one.
@@ -532,6 +533,7 @@ const ADDED = {
   '2026-11-18': ['pashkievich-ciasliar-voli'],
   '2026-12-08': ['shyla-jestesmy-waszymi-nowymi-sasiadami', 'hamilton-pandoras-star'],
   '2026-12-15': ['slizh-kultura-seksualnych-stasunkau', 'bahdanovich-vybranaje'],
+  '2026-12-16': ['pavlov-lunnaja-raduga'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -802,6 +804,7 @@ const BOOKS = [
   book('hamilton-pandoras-star', 'Питер Гамильтон', 'Звезда Пандоры', 'ru', 'sf', '#2f7f95', '#ffffff', 3),
   book('slizh-kultura-seksualnych-stasunkau', 'Наталля Сліж', 'Культура сексуальных стасункаў у Вялікім Княстве Літоўскім у XVI–XVII стст.', 'be', 'history', '#6e2329', '#f3d27a'),
   book('bahdanovich-vybranaje', 'Максім Багдановіч', 'Выбранае', 'be', 'poetry', '#5d5b59', '#ffffff', 1),
+  book('pavlov-lunnaja-raduga', 'Сергей Павлов', 'Лунная радуга: По черному следу. Мягкие зеркала', 'ru', 'sf', '#a01722', '#ffffff', 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

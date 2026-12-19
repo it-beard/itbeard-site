@@ -1502,5 +1502,34 @@ export const PROFILES = {
     form: 'novel',
     aka: ['Паўлаў', 'Сяргей Паўлаў', 'Сергей Иванович Павлов', 'Pavlov', 'Sergei Pavlov', 'Sergey Pavlov', 'Месяцовая вясёлка', 'Месячная вясёлка', 'Moon Rainbow', 'Lunar Rainbow', 'По чёрному следу', 'Па чорным сьледзе', 'Чорны сьлед', 'Мяккія люстэркі', 'Soft Mirrors', 'Аберон', 'Оберон', 'Oberon', 'Уран', 'Сатурн', 'касмадэсантнікі', 'космодесантники', 'экзоты', 'МУКБОП', 'Меф Аганн', 'Андрей Тобольский', 'Аэлита', 'Аэліта', 'Мосфильм', 'Ермаш', 'Звёзды советской фантастики', 'савецкая фантастыка', 'советская фантастика', 'АСТ', 'Астрель', 'Межова'],
   },
+  'karatkievich-chorny-zamak-alshanski-pocket': {
+    genre: ['detective', 'historical-fiction', 'classic'],
+    themes: ['history', 'gdl', 'nobility', 'ww2', 'crime', 'belarus'],
+    mood: ['tense', 'eerie'],
+    form: 'novel',
+    aka: ['Караткевич', 'Короткевич', 'Владимир Короткевич', 'Uladzimir Karatkievich', 'Karatkevich', 'Чёрный замок Ольшанский', 'Black Castle of Alshany', 'Антон Косміч', 'Косміч', 'Мар’ян Пташынскі', 'Валюжыніч', 'Ганна Альшанская', 'Альшанскі', 'Альшаны', 'Гальшаны', 'Гальшанскі замак', 'шыфр', 'пергамент', 'скарб', 'гістарычны дэтэктыў', 'кішэннае', 'мяккая вокладка', 'шахматны ферзь', 'Папуры', 'Popuri'],
+  },
+  'afinahienau-fielcary-nacyi': {
+    genre: ['memoir', 'humour'],
+    themes: ['politics', 'belarus', 'coming-of-age', 'friendship', 'everyday'],
+    mood: ['funny', 'warm'],
+    form: 'nonfiction',
+    aka: ['Афінагенаў', 'Антось Афінагенаў', 'Афиногенов', 'Антось Афиногенов', 'Afinahienau', 'Afinahenaŭ', 'Antoś Afinahenaŭ', 'Antos Afinahenau', 'Фельдшеры нации', 'Фельдшары нацыі', 'Feldschers of the Nation', 'Аўтафрашкі', 'аўтафрашкі', 'фрашкі', 'нулявыя', '2000-я', 'двухтысячныя', 'нацыянальны рух', 'апазіцыя', 'актывісты', 'актывізм', 'моладзевы рух', 'Жыве Беларусь', 'барыкады', 'аўтастоп', 'Іншыя', 'The Others', 'SayBeat', 'Сэйбіт', 'Шашалевіч'],
+  },
+  'alexievich-u-vajny-nie-zanocy-tvar': {
+    genre: ['memoir', 'classic'],
+    themes: ['ww2', 'war', 'women', 'soviet', 'death', 'violence'],
+    mood: ['tragic', 'thoughtful'],
+    form: 'nonfiction',
+    original: 'Светлана Алексиевич. У войны не женское лицо',
+    aka: ['Алексіевіч', 'Святлана Алексіевіч', 'Алексиевич', 'Светлана Алексиевич', 'Alexievich', 'Svetlana Alexievich', 'Aleksijevič', 'Śviatłana Aleksijevič', 'Alexijewitsch', 'Swetlana Alexijewitsch', 'The Unwomanly Face of War', "War's Unwomanly Face", 'Der Krieg hat kein weibliches Gesicht', 'Галасы Утопіі', 'Голоса Утопии', 'Voices of Utopia', 'Нобелеўская прэмія', 'нобелеўская лаўрэатка', 'Nobel', 'франтавічкі', 'снайперкі', 'санінструктаркі', 'лётчыцы', 'партызанкі', 'сьведчаньні', 'сведчанні', 'вусная гісторыя', 'дакументальная проза', 'Акудовіч', 'Akudovič', 'Akudowitsch', '33 кнігі для іншай Беларусі', '33 Bücher für ein anderes Belarus', 'Suhrkamp', 'Зуркамп', 'Логвінаў', 'Lohvinau'],
+  },
+  'mielez-podych-navalnicy': {
+    genre: ['classic', 'literary'],
+    themes: ['polesia', 'village', 'soviet', 'politics', 'love', '1920s'],
+    mood: ['tragic', 'thoughtful'],
+    form: 'novel',
+    aka: ['Мележ', 'Иван Мележ', 'Ivan Mielezh', 'Ivan Melezh', 'Mielež', 'Дыхание грозы', 'Breath of the Storm', 'Палеская хроніка', 'Полесская хроника', 'Palesse Chronicle', 'другая кніга трылогіі', 'Ганна Чарнушка', 'Васіль Дзяцел', 'Яўхім Глушак', 'Глушакі', 'Апейка', 'Башлыкоў', 'Міканор', 'Курані', 'Юравічы', 'калектывізацыя', 'калгас', 'перадзел зямлі', 'Ленінская прэмія', 'Папуры', 'Popuri'],
+  },
 
 }

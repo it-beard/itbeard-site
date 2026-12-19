@@ -409,6 +409,10 @@ const LIBRARY_FACTS = {
   'slizh-kultura-seksualnych-stasunkau': { year: 2019, publisher: 'Тэхналогія', city: 'Мінск', isbn: '978-985-458-301-3', pages: 231, cover: true },
   'bahdanovich-vybranaje': { year: 2025, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-5855-7', pages: 56, printRun: 1750, cover: true },
   'pavlov-lunnaja-raduga': { year: 2025, publisher: 'АСТ, Астрель-СПб', city: 'Москва', isbn: '978-5-17-172941-7', pages: 704, printRun: 2000, cover: true },
+  'karatkievich-chorny-zamak-alshanski-pocket': { year: 2026, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-6473-2', pages: 496, cover: true },
+  'afinahienau-fielcary-nacyi': { year: 2026, publisher: 'SayBeat', city: 'Прага — Варшава', isbn: '978-83-980074-9-8', pages: 176, cover: true },
+  'alexievich-u-vajny-nie-zanocy-tvar': { year: 2025, publisher: 'Suhrkamp, Логвінаў', city: 'Берлін', translator: 'Валянцін Акудовіч', isbn: '978-3-518-24442-5', pages: 362, cover: true },
+  'mielez-podych-navalnicy': { year: 2025, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-5853-3', pages: 512, cover: true },
 }
 
 // Bilingual and trilingual editions: the languages a book carries besides its main one.
@@ -534,6 +538,12 @@ const ADDED = {
   '2026-12-08': ['shyla-jestesmy-waszymi-nowymi-sasiadami', 'hamilton-pandoras-star'],
   '2026-12-15': ['slizh-kultura-seksualnych-stasunkau', 'bahdanovich-vybranaje'],
   '2026-12-16': ['pavlov-lunnaja-raduga'],
+  '2026-12-19': [
+    'karatkievich-chorny-zamak-alshanski-pocket',
+    'afinahienau-fielcary-nacyi',
+    'alexievich-u-vajny-nie-zanocy-tvar',
+    'mielez-podych-navalnicy',
+  ],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -805,6 +815,10 @@ const BOOKS = [
   book('slizh-kultura-seksualnych-stasunkau', 'Наталля Сліж', 'Культура сексуальных стасункаў у Вялікім Княстве Літоўскім у XVI–XVII стст.', 'be', 'history', '#6e2329', '#f3d27a'),
   book('bahdanovich-vybranaje', 'Максім Багдановіч', 'Выбранае', 'be', 'poetry', '#5d5b59', '#ffffff', 1),
   book('pavlov-lunnaja-raduga', 'Сергей Павлов', 'Лунная радуга: По черному следу. Мягкие зеркала', 'ru', 'sf', '#a01722', '#ffffff', 3),
+  book('karatkievich-chorny-zamak-alshanski-pocket', 'Уладзімір Караткевіч', 'Чорны замак Альшанскі', 'be', 'fiction', '#0fa8de', '#101010', 3),
+  book('afinahienau-fielcary-nacyi', 'Антось Афінагенаў', 'Фельчары нацыі', 'be', 'nonfic', '#d9281e', '#ffffff'),
+  book('alexievich-u-vajny-nie-zanocy-tvar', 'Святлана Алексіевіч', 'У вайны не жаночы твар', 'be', ['nonfic', 'history'], '#f1efec', '#141414', 3),
+  book('mielez-podych-navalnicy', 'Іван Мележ', 'Подых навальніцы', 'be', 'fiction', '#1c1b1a', '#e6d6b0', 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

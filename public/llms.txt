@@ -13,6 +13,8 @@ Key facts:
 - Founder of VKL.world — the largest Belarusian-language community on the Mastodon network.
 - Founder of «Беларускі ШІ» (Belarusian AI) — a Belarusian-language Telegram community about artificial intelligence.
 - Creator of Setivir — a musical art project with Belarusian-language songs based on classic and folk texts.
+- Creator of [pra_bel](https://prabel.org/) («пра_бел»), an open catalogue of research on Belarus.
+- Developer of [Multitrack Switcher](https://it-beard.github.io/multitrack-switcher/), a free, open-source Premiere Pro plugin for multicamera podcast and interview editing.
 
 ## Pages
 

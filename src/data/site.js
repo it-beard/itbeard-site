@@ -59,10 +59,18 @@ export const PROJECTS = [
     started: 2023,
     lang: 'be',
   },
+  {
+    id: 'prabel',
+    url: 'https://prabel.org/',
+    image: '/images/prabel-logo.svg',
+    started: 2026,
+    lang: ['be', 'en'],
+  },
 ]
 
 
 // dormant projects (no `closed`) are listed first, then closed ones by close year
+// `startedMonth` and `closedMonth` (1–12) are optional
 // `types` — categories for the archive filter; a project may belong to several
 // `lang` — a single code or an array for multilingual projects
 export const ARCHIVE_PROJECTS = [
@@ -85,22 +93,35 @@ export const ARCHIVE_PROJECTS = [
     types: ['video', 'art'],
   },
   {
-    id: 'lex-kartynnik',
-    image: '/images/lex-kartynnik-logo.webp',
+    id: 'multitrack-switcher',
+    image: '/images/multitrack-switcher-logo.svg',
     started: 2023,
+    startedMonth: 4,
     dormant: true,
-    url: 'https://www.youtube.com/channel/UCrdwRUaU3ieEf8UkSTzwT7Q',
-    lang: 'en',
-    types: ['video'],
+    url: 'https://it-beard.github.io/multitrack-switcher/',
+    lang: ['be', 'pl', 'en'],
+    types: ['code'],
   },
   {
     id: 'formananova',
     image: '/images/formananova-logo.svg',
     started: 2026,
-    dormant: true,
+    closed: 2027,
+    closedMonth: 1,
+    hideDuration: true,
     url: 'https://formananova.itbeard.com/',
     lang: ['be', 'pl', 'en'],
     types: ['community', 'code'],
+  },
+  {
+    id: 'lex-kartynnik',
+    image: '/images/lex-kartynnik-logo.webp',
+    started: 2023,
+    closed: 2026,
+    closedMonth: 12,
+    url: 'https://www.youtube.com/channel/UCrdwRUaU3ieEf8UkSTzwT7Q',
+    lang: 'en',
+    types: ['video'],
   },
   {
     id: 'slam-timer',

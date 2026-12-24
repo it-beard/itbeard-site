@@ -63,6 +63,14 @@ filters:
 
 **«Уладар Пярсьцёнкаў па-беларуску»** — YouTube-канал, дзе я паціху агучваю «Ўладара Пярсьцёнкаў» паводле перакладу Дзьмітрыя Магілеўцава й Крысьціны Курчанковай.
 
+## Multitrack Switcher {#multitrack-switcher}
+
+**Multitrack Switcher** — мой бясплатны плагін з адкрытым кодам для шматкамернага мантажу падкастаў і інтэрв’ю ў Adobe Premiere Pro.
+
+Па гуку зь мікрафонаў плагін вызначае, хто гаворыць, і пераключае камеру на гэтага чалавека. Калі суразмоўцы гавораць адначасова, уключае агульны плян.
+
+Беларускі інтэрфэйс ёсьць і кірыліцай, і лацінкай.
+
 ## DunkelSaga {#dunkelsaga}
 
 **DunkelSaga** — музычны праект зь песьнямі пра адметныя падзеі сусьвету «Ўладара Пярсьцёнкаў», згенераванымі праз Suno: ад dark folk да эпічнага металу на нямецкай мове.
@@ -97,13 +105,13 @@ filters:
 
 **«Lex Kartynnik»** — мой англамоўны YouTube-канал пра навуку, праграмаваньне і ШІ.
 
-Спроба размаўляць з сусьветнай аўдыторыяй наўпрост; часам там нешта зьяўляецца.
+Я завёў яго, каб наўпрост размаўляць з гледачамі з усяго сьвету.
 
 ## #formananova {#formananova}
 
-**«Фітнес-адвэнт #formananova»** — сьнежаньскі выклік, які мы ладзім разам з Эміліяй Гаўрус: з 1 па 31 сьнежня трэба набраць ня менш за 21 дзень актыўнасьці, па 30 хвілін руху ў кожным.
+**«Фітнес-адвэнт #formananova»** — сьнежаньскі выклік, які мы зладзілі разам з Эміліяй Гаўрус. З 1 па 31 сьнежня трэба было набраць ня менш за 21 дзень актыўнасьці, па 30 хвілін руху ў кожным.
 
-На сайце — асабісты каляндар, лідарборд зь літаратурнымі імёнамі і акенцы зь невялікімі заданьнямі на добрую справу, а ў канцы — розыгрыш падарункаў. Праект валанцёрскі і некамерцыйны.
+На сайце былі асабісты каляндар, лідарборд зь літаратурнымі імёнамі і акенцы з заданьнямі на добрыя справы. Напрыканцы ўдзельнікаў чакаў розыгрыш падарункаў. Гэта быў валанцёрскі некамерцыйны праект.
 
 ## Imbalanced Dialogues {#imbalanced-dialogues}
 
@@ -247,6 +255,14 @@ On it, I make science-adjacent and technical interviews about programming langua
 
 **«Уладар Пярсьцёнкаў па-беларуску»** — a YouTube channel where I'm slowly voicing “The Lord of the Rings” in Belarusian, based on the translation by Dzmitry Mahileutsau and Krystsina Kurchankova.
 
+## Multitrack Switcher {#multitrack-switcher}
+
+**Multitrack Switcher** is my free, open-source Adobe Premiere Pro plugin for editing multicamera podcasts and interviews.
+
+It listens to each microphone and cuts to the person speaking. When people talk at the same time, it switches to a wide shot.
+
+The Belarusian interface is available in both Cyrillic and Latin script.
+
 ## DunkelSaga {#dunkelsaga}
 
 **DunkelSaga** — a music project with songs about notable events of The Lord of the Rings universe, generated via Suno: from dark folk to epic metal, in German.
@@ -281,13 +297,13 @@ The site has no database, runs entirely in the browser and collects nothing. The
 
 **«Lex Kartynnik»** — my English-language YouTube channel about science, programming and AI.
 
-An attempt to talk to a global audience directly; something appears there occasionally.
+I started it to speak directly to viewers around the world.
 
 ## #formananova {#formananova}
 
-**«Fitness Advent #formananova»** — a December challenge that Emiliya Gawrus and I run together: between December 1 and 31 you need to collect at least 21 active days, each with 30 minutes of movement or more.
+**«Fitness Advent #formananova»** was a December challenge that Emiliya Gawrus and I ran together. The goal was to get at least 30 minutes of exercise on 21 or more days between December 1 and 31.
 
-The site has a personal calendar, a leaderboard under literary names, and little windows with small good-deed tasks; at the end comes a prize draw. The project is volunteer-run and non-commercial.
+The site featured a personal calendar, a leaderboard with literary pseudonyms and little windows suggesting good deeds. A prize draw rounded off the challenge. It was a volunteer-run, non-commercial project.
 
 ## Imbalanced Dialogues {#imbalanced-dialogues}
 

@@ -26,8 +26,8 @@ labels:
   close: { be: Зачыніць, en: Close }
   closedIn: { be: скончаны ў, en: finished in }
   closedInHint:
-    be: Год, калі праект канчаткова скончыўся
-    en: The year the project finally ended
+    be: Дата, калі праект канчаткова скончыўся
+    en: The date the project ended
   since: { be: з, en: since }
   sinceHint:
     be: Дата, калі праект пачаўся

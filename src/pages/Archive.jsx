@@ -1,18 +1,19 @@
 import { useState } from 'react'
 import { useLang } from '../lib/LangContext'
-import { getPage, getSection, langsOf, mdInline, plural } from '../lib/content'
+import { archiveDate, getPage, getSection, langsOf, mdInline, plural } from '../lib/content'
 import { useTitle } from '../lib/useTitle'
 import Md from '../lib/Md'
 import Ornament from '../components/Ornament'
 import { ARCHIVE_PROJECTS } from '../data/site'
 
 // «5 гадоў»: 1 год / 2–4 гады / інакш гадоў, respecting 11–14
-function formatDuration(years, labels) {
+function formatDuration({ started, startedMonth, closed, closedMonth }, now, labels) {
+  const endMonth = closed ? closedMonth : now.getMonth() + 1
+  let years = (closed ?? now.getFullYear()) - started
+  if (startedMonth && endMonth && endMonth < startedMonth) years--
   if (years < 1) return labels.lessThanYear
   return `${years} ${plural(years, { one: labels.yearOne, few: labels.yearFew, many: labels.yearMany })}`
 }
-
-const NOW = new Date().getFullYear()
 
 export default function Archive() {
   const { lang } = useLang()
@@ -22,6 +23,7 @@ export default function Archive() {
 
   const intro = getSection(page, 'intro')
 
+  const now = new Date()
   const total = ARCHIVE_PROJECTS.length
   const dormantCount = ARCHIVE_PROJECTS.filter((p) => p.dormant).length
   const counterHint = page.counterHint
@@ -118,7 +120,7 @@ export default function Archive() {
                     <h3 dangerouslySetInnerHTML={{ __html: mdInline(card.title) }} />
                     <div className="card-chips">
                       <span className="range-chip" title={shared.labels.sinceHint}>
-                        {shared.labels.since} {p.started}
+                        {shared.labels.since} {archiveDate(p, 'started', lang)}
                       </span>
                       {langsOf(p).map((code) => (
                         <span
@@ -135,11 +137,11 @@ export default function Archive() {
                 <Md className="card-body prose" html={card.html} />
                 <div className="card-foot">
                   <span className="card-closed" title={p.dormant ? page.dormantHint : shared.labels.closedInHint}>
-                    {p.dormant ? page.dormantLabel : `${shared.labels.closedIn} ${p.closed}`}
+                    {p.dormant ? page.dormantLabel : `${shared.labels.closedIn} ${archiveDate(p, 'closed', lang)}`}
                   </span>
                   {!p.hideDuration && (
                     <span className="card-duration" title={shared.labels.durationHint}>
-                      {formatDuration((p.closed ?? NOW) - p.started, shared.labels)}
+                      {formatDuration(p, now, shared.labels)}
                     </span>
                   )}
                 </div>

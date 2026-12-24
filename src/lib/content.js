@@ -27,6 +27,16 @@ const MONTHS = {
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
 }
 
+// «з красавіка» takes the genitive, «скончаны ў сьнежні» the locative.
+const MONTHS_BE_LOCATIVE = ['студзені', 'лютым', 'сакавіку', 'красавіку', 'траўні', 'чэрвені', 'ліпені', 'жніўні', 'верасьні', 'кастрычніку', 'лістападзе', 'сьнежні']
+
+export function archiveDate(project, field, lang) {
+  const month = project[`${field}Month`]
+  if (!month) return project[field]
+  const names = lang === 'be' && field === 'closed' ? MONTHS_BE_LOCATIVE : MONTHS[lang]
+  return `${names[month - 1]} ${project[field]}`
+}
+
 // Pick the noun form for a count: 1 год / 2–4 гады / 5+ гадоў, respecting 11–14.
 // `forms` is { one, few, many }; English labels simply repeat the plural in few/many.
 export function plural(n, forms) {

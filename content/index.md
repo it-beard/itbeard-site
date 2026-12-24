@@ -89,6 +89,12 @@ Mastodon — разьмеркаваны аналаг Twitter, без рэкла�
 
 Да кожнага трэка я дадаю гісторыю яго стварэньня, культурныя нататкі да тэксту, прампты і цікавосткі.
 
+## prabel.org {#prabel}
+
+**«пра_бел»** — адкрыты каталог навуковых працаў пра Беларусь. Тут я зьбіраю ў адным месцы дасьледаваньні з розных крыніцаў.
+
+На партале можна сачыць за новымі публікацыямі аўтараў, захоўваць працы ў сваёй бібліятэцы і абмяркоўваць прачытанае з ШІ.
+
 <!-- en -->
 
 # My Active Projects {#projects}
@@ -134,3 +140,9 @@ Conversations about AI, LLMs, creating AI content, news, Belarusianness in AI, b
 **«Setivir»** is my musical art project in which I create the “music of the Tutejšyja” (“the locals”): Belarusian-language songs set to texts by classic Belarusian authors, folk lyrics, and my own poetry, in contemporary arrangements.
 
 Each track comes with the story of its creation, cultural notes on the lyrics, prompts, and fun facts.
+
+## prabel.org {#prabel}
+
+**«pra_bel»** is an open catalogue of research on Belarus. I bring together papers from different sources so you can find them in one place.
+
+You can follow authors, save papers to your library and discuss what you’ve read with AI.

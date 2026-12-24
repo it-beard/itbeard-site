@@ -250,6 +250,7 @@ const LIBRARY_FACTS = {
   'rowling-hary-poter-2': { year: 2025, publisher: 'Янушкевіч', translator: 'Алена Пятровіч', isbn: '978-83-68202-23-6', pages: 356, cover: true },
   'rowling-hary-poter-3': { year: 2025, publisher: 'Янушкевіч', translator: 'Алена Пятровіч', isbn: '978-83-68202-24-3', pages: 448, cover: true },
   'rowling-hary-poter-4': { year: 2025, publisher: 'Янушкевіч', translator: 'Алена Пятровіч', isbn: '978-83-68202-25-0', pages: 712, cover: true },
+  'rowling-hary-poter-5': { year: 2026, publisher: 'Янушкевіч', translator: 'Алена Пятровіч', isbn: '978-83-68202-65-6', pages: 912, cover: true },
   'bradbury-marsijanskija-chroniki': { year: 2025, publisher: 'Янушкевіч', translator: 'Іван Бульва', isbn: '978-83-68202-28-1', pages: 312, cover: true },
   'adams-autaspynam-pa-halaktycy': { year: 2015, publisher: 'Логвінаў', city: 'Вільня', translator: 'Павал Касцюкевіч', isbn: '978-609-8147-06-3', pages: 224, cover: true },
   'homer-ilijada': { year: 2024, publisher: 'Полацкія лабірынты', city: 'Варшава', translator: 'Лявон Баршчэўскі', isbn: '978-83-965621-6-6', pages: 472, cover: true },
@@ -544,6 +545,7 @@ const ADDED = {
     'alexievich-u-vajny-nie-zanocy-tvar',
     'mielez-podych-navalnicy',
   ],
+  '2026-12-24': ['rowling-hary-poter-5'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -819,6 +821,7 @@ const BOOKS = [
   book('afinahienau-fielcary-nacyi', 'Антось Афінагенаў', 'Фельчары нацыі', 'be', 'nonfic', '#d9281e', '#ffffff'),
   book('alexievich-u-vajny-nie-zanocy-tvar', 'Святлана Алексіевіч', 'У вайны не жаночы твар', 'be', ['nonfic', 'history'], '#f1efec', '#141414', 3),
   book('mielez-podych-navalnicy', 'Іван Мележ', 'Подых навальніцы', 'be', 'fiction', '#1c1b1a', '#e6d6b0', 3),
+  volume('rowling-hary-poter-5', 'Дж. К. Роўлінг', 'Гары Потэр і Ордэн Фенікса', 'be', 'sf', 'Гары Потэр', 5, 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

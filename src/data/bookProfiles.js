@@ -262,6 +262,14 @@ export const PROFILES = {
     original: 'J. K. Rowling. Harry Potter and the Goblet of Fire',
     aka: ['Роулинг', 'Ролінг', 'Гарри Поттер', 'Harry Potter', 'Хогвартс', 'Кубок огня', 'Goblet of Fire'],
   },
+  'rowling-hary-poter-5': {
+    genre: ['ya-fantasy', 'classic'],
+    themes: ['magic', 'school', 'friendship', 'coming-of-age'],
+    mood: ['tense', 'dark'],
+    form: 'novel',
+    original: 'J. K. Rowling. Harry Potter and the Order of the Phoenix',
+    aka: ['Роулинг', 'Ролінг', 'Гарри Поттер', 'Harry Potter', 'Хогвартс', 'Орден Феникса', 'Order of the Phoenix'],
+  },
   'bradbury-marsijanskija-chroniki': {
     genre: ['science-fiction', 'classic'],
     themes: ['mars', 'space', 'colonisation', 'aliens', 'humanity'],

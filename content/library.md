@@ -134,6 +134,10 @@ title: { be: Бібліятэка, en: Library }
 
 Чацьвёртая кніга: Гары зьбіраецца на Чэмпіянат сьвету па квідычы, а ў Хогвартсе ўпершыню за сотні гадоў ладзяць спаборніцтва з удзелам дзьвюх іншых школаў магіі. Упершыню па-беларуску — пераклад з ангельскай Алены Пятровіч, 712 старонак; вокладка Браяна Сэлзьніка. Кніга выйшла ў 2025 годзе.
 
+## Гары Потэр і Ордэн Фенікса {#rowling-hary-poter-5}
+
+На пятым годзе вучобы ў Хогвартсе Гары сам бярэцца вучыць сяброў абараняцца ад цёмнай магіі. Займаюцца ўпотай, бо на ўроках Далорэс Амбрыдж ахоўныя заклёны можна вывучаць толькі па падручніку. Першае беларускае выданьне выйшла ў 2026 годзе ў перакладзе Алены Пятровіч з ілюстрацыяй Браяна Сэлзьніка на вокладцы.
+
 ## Марсіянскія хронікі {#bradbury-marsijanskija-chroniki}
 
 Цыкл зьвязаных паміж сабою апавяданьняў пра каланізацыю Марса: людзі выходзяць за межы свайго сьвету і прыносяць з сабою ўсе яго праблемы. Першае беларускае выданьне — продаж пачаўся 18 лютага 2025 году; «Янушкевіч» набыў правы яшчэ на два раманы Брэдберы. З ангельскай пераклаў Іван Бульва.
@@ -957,6 +961,10 @@ The third book: after twelve years in the fortress of Azkaban, Sirius Black, bel
 ## Гары Потэр і Келіх агню {#rowling-hary-poter-4}
 
 Book four: Harry heads for the Quidditch World Cup, while Hogwarts hosts, for the first time in centuries, a contest with two other schools of magic. The first Belarusian edition: translated from English by Alena Piatrovich, 712 pages, cover by Brian Selznick. Published in 2025.
+
+## Гары Потэр і Ордэн Фенікса {#rowling-hary-poter-5}
+
+In Harry’s fifth year at Hogwarts, Dolores Umbridge limits her lessons to textbook theory. Harry starts meeting his friends in secret to teach them how to cast defensive spells. The first Belarusian edition appeared in 2026, translated by Alena Piatrovich with cover art by Brian Selznick.
 
 ## Марсіянскія хронікі {#bradbury-marsijanskija-chroniki}
 

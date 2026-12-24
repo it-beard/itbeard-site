@@ -3176,6 +3176,11 @@ a[href^="lightbox:"] {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* The publisher's image includes a margin and a drop shadow around the cover. */
+img[src="/images/library/rowling-hary-poter-5.webp"] {
+  object-view-box: inset(3.6% 16% 8.8% 13.2%);
+}
+
 /* the cover swings open on its spine, so the box needs depth */
 .book-cover {
   position: relative;

@@ -25,7 +25,7 @@ Key facts:
 - [My books](https://itbeard.com/books): home library of more than 170 books with covers and notes, plus a wanted list of rare Belarusian editions
 - [My vinyl](https://itbeard.com/vinyl): vinyl record collection
 - [Sites on itbeard.com](https://itbeard.com/sites): sites and web apps that live on itbeard.com subdomains, with links to each
-- [Thank me](https://itbeard.com/support): ways to say thanks via Patreon, Stripe (one-time or recurring), Tribute, or cryptocurrency
+- [Thank me](https://itbeard.com/support): monthly support on Patreon or a one-time thank-you via Stripe, Tribute, or cryptocurrency
 - [Contacts](https://itbeard.com/contacts): Telegram, email, Mastodon, LinkedIn, GitHub
 
 ## Elsewhere

@@ -1926,67 +1926,193 @@ body.theme-restore #app {
 }
 
 /* ===== Support ===== */
+.support-head,
 .support-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  max-width: 760px;
+  max-width: 1000px;
 }
 
-.support-intro {
-  margin-bottom: 4px;
+.support-head {
+  padding-bottom: 10px;
 }
 
-.support-intro p {
-  font-size: 17px;
-  line-height: 1.7;
-  color: var(--text);
+.support-head .prose p {
+  max-width: 90ch;
+  text-wrap: pretty;
+}
+
+.support-list {
+  display: grid;
+  gap: 28px;
+  padding-bottom: 48px;
+}
+
+.support-head .prose a {
+  color: #ff868b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.support-list #once {
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
+.support-list h2 {
+  margin-bottom: 12px;
+  font-size: clamp(20px, 3vw, 25px);
+  line-height: 1.3;
+}
+
+.support-list section,
+.support-card {
+  min-width: 0;
 }
 
 .support-card {
-  padding: 24px 26px;
+  padding: clamp(16px, 2.5vw, 24px);
   border-radius: var(--radius);
-  border: 1px solid var(--line);
+  border: 1px solid #474747;
   background: var(--bg-raised);
+  scroll-margin-top: calc(var(--header-h) + 12px);
 }
 
-.support-card-head {
+.support-card h3 {
   display: flex;
   align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
+  gap: 12px;
+  font-size: 20px;
+  line-height: 1.3;
 }
 
-.support-card h2 {
-  font-size: 22px;
-  margin-bottom: 0;
-  color: var(--text);
+.support-card .prose p {
+  margin: 10px 0 0;
+  color: #ddd;
+  font-size: 16px;
+  text-wrap: pretty;
+}
+
+.support-card .prose strong {
+  color: #fff;
+}
+
+.support-card .btn {
+  text-align: center;
+  min-height: 46px;
 }
 
 .support-logo {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  font-size: 22px;
+  flex: 0 0 38px;
+  height: 38px;
+  border-radius: 11px;
+  font-size: 19px;
   color: #fff;
 }
 
-.support-logo-patreon {
-  background: #ff424d;
+.support-logo-patreon { background: #e83f42; }
+.support-logo-stripe { background: #635bff; }
+.support-logo-tribute { background: #198bc5; }
+.support-logo-crypto { background: #df840c; }
+
+.support-card#patreon {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 36px;
+  align-content: center;
+  background: linear-gradient(110deg, #33292b, #41272c);
+  border-color: #704046;
 }
 
-.support-logo-stripe {
-  background: #635bff;
+.patreon-join {
+  grid-area: 1 / 2 / 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.support-heart {
+  width: 106px;
+  color: #ff6268;
+}
+
+.patreon-join .btn {
+  background: #ff656e;
+  color: #251417;
+}
+
+.patreon-join .btn:hover {
+  background: #ff8a91;
+}
+
+.support-once {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.support-card#stripe {
+  grid-row: span 2;
+}
+
+@media (min-width: 741px) {
+  .support-once #tribute,
+  .support-once #crypto {
+    padding-block: 16px;
+  }
+
+  .support-once:not(:has(details[open])) #stripe {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .support-once:not(:has(details[open])) .stripe-thanks {
+    flex-grow: 1;
+    align-content: space-between;
+  }
+}
+
+.support-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  margin: 6px 0 -8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ff868b;
+  cursor: pointer;
+  list-style: none;
+}
+
+#tribute .support-action {
+  color: #78ccff;
+}
+
+.support-action:hover {
+  text-decoration: underline;
+}
+
+.support-action::-webkit-details-marker {
+  display: none;
+}
+
+.support-action .icon {
+  font-size: 12px;
+}
+
+details[open] .support-action .icon {
+  transform: rotate(180deg);
 }
 
 .stripe-thanks {
   display: grid;
-  gap: 16px;
-  margin-top: 18px;
+  gap: 18px;
+  margin-top: 20px;
 }
 
 .stripe-thanks fieldset {
@@ -1997,7 +2123,7 @@ body.theme-restore #app {
 }
 
 .stripe-thanks legend {
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   padding: 0;
   font-size: 14px;
   font-weight: 700;
@@ -2006,7 +2132,7 @@ body.theme-restore #app {
 .tip-options {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .tip-options label {
@@ -2022,13 +2148,13 @@ body.theme-restore #app {
 
 .tip-options span {
   display: block;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
+  padding: 10px;
+  border: 1px solid #626262;
   border-radius: 10px;
   background: var(--bg-deep);
   text-align: center;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .tip-options label:hover span {
@@ -2047,71 +2173,67 @@ body.theme-restore #app {
   outline-offset: 2px;
 }
 
-.stripe-thanks p {
-  font-size: 14px;
-  color: #ccc;
-  overflow-wrap: anywhere;
-}
-
-.stripe-thanks p a {
-  color: var(--accent-hover);
-  text-decoration: underline;
-}
-
-.stripe-thanks .btn {
-  text-align: center;
-}
-
-.support-logo-tribute {
-  background: #2aabee;
-}
-
-.support-logo-crypto {
-  background: #f7931a;
-}
-
-.support-card .prose p {
-  font-size: 16px;
-  color: #c9c9c9;
-}
-
-.support-card .prose em {
-  color: var(--muted);
-}
-
 .crypto-list {
   list-style: none;
-  margin: 14px 0 0;
+  margin: 16px 0 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  display: grid;
+  gap: 10px;
 }
 
 .crypto-list li {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto;
   align-items: center;
-  gap: 12px;
-  padding: 9px 12px;
+  gap: 8px;
+  padding: 10px;
   border-radius: 10px;
   background: var(--bg-deep);
-  border: 1px solid var(--line);
 }
 
 .crypto-list b {
-  flex-shrink: 0;
-  min-width: 60px;
-  color: var(--accent-bright);
   font-size: 14px;
 }
 
 .crypto-list code {
-  flex: 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  grid-area: 2 / 1 / auto / -1;
+  overflow-wrap: anywhere;
   font-size: 13px;
-  color: var(--muted);
+  color: #ccc;
+  user-select: all;
+}
+
+@media (max-width: 740px) {
+  .support-card#patreon,
+  .support-once {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .support-card#patreon {
+    position: relative;
+  }
+
+  .patreon-join {
+    grid-area: auto;
+    margin-top: 16px;
+    align-items: stretch;
+  }
+
+  .support-heart {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 66px;
+  }
+
+  .support-card#stripe {
+    grid-row: auto;
+  }
+
+  .support-head .prose p,
+  .support-card .prose p {
+    font-size: 15px;
+  }
 }
 
 .copy-btn {

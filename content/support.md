@@ -1,67 +1,60 @@
 ---
 title:
   be: Падзякаваць
-  en: Thank me
+  en: Say thanks
 description:
-  be: >-
-    Падзякаваць Аляксею Картыньніку (АйЦіБарада) за відэа і падкасты
-    можна праз Patreon, Stripe, Tribute або крыптагрошамі.
-  en: >-
-    Thank Aliaksei Kartynnik (ITBeard) for his videos and podcasts
-    via Patreon, Stripe, Tribute or cryptocurrency.
+  be: Падтрымлівайце АйЦіБараду штомесяц на Patreon ці падзякуйце адзін раз праз Stripe, Tribute або крыптагрошамі.
+  en: Support ITBeard monthly on Patreon or send a one-time thank-you via Stripe, Tribute or crypto.
 labels:
+  monthly: { be: Штомесячная падтрымка, en: Monthly support }
+  join: { be: Падпісацца на Patreon, en: Join me on Patreon }
+  once: { be: Падзякаваць адзін раз, en: One-time support }
+  amount: { be: Выберыце суму, en: Choose an amount }
+  other: { be: Свая сума, en: Other }
+  enter: { be: Увесьці суму ў Stripe, en: Enter amount on Stripe }
+  pay: { be: Падзякаваць, en: Send }
+  telegram: { be: Адкрыць у Telegram, en: Open in Telegram }
+  wallets: { be: Адрасы гаманцоў, en: Wallet addresses }
   copy: { be: Скапіяваць, en: Copy }
   copied: { be: Скапіявана!, en: Copied! }
-  frequency: { be: Як часта, en: Frequency }
-  once: { be: Адзін раз, en: One-time }
-  week: { be: Штотыдзень, en: Weekly }
-  month: { be: Штомесяц, en: Monthly }
-  year: { be: Штогод, en: Yearly }
-  amount: { be: Сума, en: Amount }
-  other: { be: Свая сума, en: Other amount }
-  enter: { be: Увесьці суму ў Stripe, en: Enter amount on Stripe }
-  pay: { be: Падзякаваць, en: Say thanks }
-  recurring:
-    be: Грошы будуць сьпісвацца аўтаматычна. Каб скасаваць рэгулярныя плацяжы, напішыце мне на
-    en: This payment repeats automatically. To cancel, email me at
 ---
 
 <!-- be -->
 
-Я раблю шмат розных праектаў: ствараю відэа і падкасты, разьвіваю суполкі, дзялюся ведамі і запускаю новыя ініцыятывы. Калі маеце жаданьне і магчымасьць падзякаваць мне за гэтую працу, ніжэй сабраныя ўсе даступныя спосабы.
+Дзякуй, што вы тут! Вашая падтрымка матывуе мяне здымаць відэа, запісваць падкасты, разьвіваць цяперашнія праекты й брацца за новыя. Можна [стаць патронам](#patreon) ці [падзякаваць разава](#once).
 
-# Праз Patreon {#patreon}
+# Patreon {#patreon}
 
-Можна падзякаваць мне і маім праектам праз [Patreon](https://www.patreon.com/itbeard). Вашая дапамога робіць значны ўнёсак у тое, чым я займаюся, вялікі дзякуй!
+Вы самі выбіраеце, якой сумаю падтрымліваць мяне штомесяц. А я час ад часу выкладаю толькі для патронаў **«Навіны Барады»** — пра тое, чым жыву і над чым працую.
 
-# Праз Stripe {#stripe}
+# Stripe {#stripe}
 
-Калі вам спадабалася відэа ці выпуск падкасту, тут можна падзякаваць мне за яго. Вашая падтрымка матывуе мяне рабіць новыя выпускі. Дзякуй! 🤗
+Карткаю, без падпіскі. Да падзякі можна дадаць колькі словаў для мяне.
 
-# Праз Tribute {#tribute}
+# Tribute {#tribute}
 
-Падзякаваць можна праз [афіцыйнага Telegram-бота «Tribute»](https://telegram.me/tribute/app?startapp=dn4b) — падыдзе любая картка зь любой краіны. Кожны такі данат дадае +100 да маёй матывацыі працягваць працу, дзякуй!
+У Telegram выберыце суму й пакіньце **«Адзін раз»** (One-Time).
 
-# Крыптагрошамі {#crypto}
+# Крыптагрошы {#crypto}
 
-Для крыптаэнтузіястаў ёсьць магчымасьць падзякаваць мне крыптагрошамі наўпрост. Вялікі вам дзякуй!
+Спраўдзіце сетку перад пераказам.
 
 <!-- en -->
 
-I work on many different projects: creating videos and podcasts, growing communities, sharing knowledge, and launching new initiatives. If you would like to thank me for this work and are able to, you will find all the available ways below.
+Thanks for being here! Your support keeps me making videos and podcasts, working on the projects you already use and starting new ones. You can [become a patron](#patreon) or [send a one-time thank-you](#once).
 
-# Via Patreon {#patreon}
+# Patreon {#patreon}
 
-You can thank me and contribute to my projects through [Patreon](https://www.patreon.com/itbeard). Your help makes a meaningful contribution to what I do. Thank you very much!
+Choose how much to contribute each month. From time to time I share **«Навіны Барады»** (Beard News) just with patrons — personal updates on my life and what I’m working on.
 
-# Via Stripe {#stripe}
+# Stripe {#stripe}
 
-Enjoyed a video or podcast episode? You can say thanks here. Your support keeps me making new episodes. Thank you! 🤗
+Pay once by card. You can leave me a note at checkout.
 
-# Via Tribute {#tribute}
+# Tribute {#tribute}
 
-You can say thanks through [the official Tribute Telegram bot](https://telegram.me/tribute/app?startapp=dn4b) using any card from any country. Each donation adds +100 to my motivation to keep working. Thank you!
+Choose an amount in Telegram and leave **One-Time** selected.
 
-# With crypto {#crypto}
+# Crypto {#crypto}
 
-Crypto enthusiasts can thank me directly with cryptocurrency. Thank you very much!
+Check the network before sending.

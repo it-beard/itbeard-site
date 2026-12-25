@@ -4,10 +4,10 @@ title:
   en: Thank me
 description:
   be: >-
-    Спосабы падзякаваць Аляксею Картыньніку (АйЦіБарада): Buy Me a Coffee,
-    Patreon, Tribute любой карткай зь любой краіны і крыптагрошы.
+    Спосабы падзякаваць Аляксею Картыньніку (АйЦіБарада): Patreon,
+    Tribute любой карткай зь любой краіны і крыптагрошы.
   en: >-
-    Ways to thank Aliaksei Kartynnik (ITBeard): Buy Me a Coffee, Patreon,
+    Ways to thank Aliaksei Kartynnik (ITBeard): Patreon,
     Tribute with any card from any country, and cryptocurrency.
 labels:
   copy: { be: Скапіяваць, en: Copy }
@@ -17,10 +17,6 @@ labels:
 <!-- be -->
 
 Я раблю шмат розных праектаў: ствараю відэа і падкасты, разьвіваю суполкі, дзялюся ведамі і запускаю новыя ініцыятывы. Калі маеце жаданьне і магчымасьць падзякаваць мне за гэтую працу, ніжэй сабраныя ўсе даступныя спосабы.
-
-# Праз Buy Me a Coffee {#buymeacoffee}
-
-Можна [пачаставаць мяне кавай праз Buy Me a Coffee](https://buymeacoffee.com/itbead). Гэта просты спосаб аднаразова падзякаваць за маю працу, вялікі дзякуй!
 
 # Праз Patreon {#patreon}
 
@@ -37,10 +33,6 @@ labels:
 <!-- en -->
 
 I work on many different projects: creating videos and podcasts, growing communities, sharing knowledge, and launching new initiatives. If you would like to thank me for this work and are able to, you will find all the available ways below.
-
-# Via Buy Me a Coffee {#buymeacoffee}
-
-You can [buy me a coffee through Buy Me a Coffee](https://buymeacoffee.com/itbead). It is a simple way to say thanks for my work with a one-time contribution. Thank you!
 
 # Via Patreon {#patreon}
 

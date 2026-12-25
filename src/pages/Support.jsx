@@ -8,7 +8,6 @@ import Icon from '../components/Icon'
 import { CRYPTO_WALLETS } from '../data/site'
 
 const SUPPORT_ICONS = {
-  buymeacoffee: 'mug-hot',
   patreon: 'patreon',
   tribute: 'telegram',
   crypto: 'bitcoin',
@@ -51,7 +50,7 @@ export default function Support() {
   const page = getPage('support', lang)
   useTitle(page.title, page.description, '/support')
 
-  const sections = ['buymeacoffee', 'patreon', 'tribute', 'crypto'].map((id) => getSection(page, id))
+  const sections = ['patreon', 'tribute', 'crypto'].map((id) => getSection(page, id))
 
   return (
     <main>

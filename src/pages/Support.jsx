@@ -5,12 +5,57 @@ import { useTitle } from '../lib/useTitle'
 import Md from '../lib/Md'
 import Ornament from '../components/Ornament'
 import Icon from '../components/Icon'
-import { CRYPTO_WALLETS } from '../data/site'
+import { CONTACT_LINKS, CRYPTO_WALLETS } from '../data/site'
+import { STRIPE_LINKS } from '../data/stripe'
 
 const SUPPORT_ICONS = {
   patreon: 'patreon',
+  stripe: 'credit-card',
   tribute: 'telegram',
   crypto: 'bitcoin',
+}
+
+function Options({ name, title, choices, value, onChange }) {
+  return (
+    <fieldset>
+      <legend>{title}</legend>
+      <div className="tip-options">
+        {Object.entries(choices).map(([key, text]) => (
+          <label key={key}>
+            <input type="radio" name={name} value={key} checked={value === key} onChange={() => onChange(key)} />
+            <span>{text}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
+function StripeThanks({ labels }) {
+  const [frequency, setFrequency] = useState('once')
+  const [amount, setAmount] = useState('10')
+  const links = STRIPE_LINKS[frequency]
+  const frequencies = Object.fromEntries(Object.keys(STRIPE_LINKS).map((key) => [key, labels[key]]))
+  const amounts = Object.fromEntries(Object.keys(links).map((key) => [key, key === 'other' ? labels.other : `€${key}`]))
+  const changeFrequency = (key) => {
+    if (!STRIPE_LINKS[key][amount]) setAmount('10')
+    setFrequency(key)
+  }
+
+  return (
+    <div className="stripe-thanks">
+      <Options name="frequency" title={labels.frequency} choices={frequencies} value={frequency} onChange={changeFrequency} />
+      <Options name="amount" title={labels.amount} choices={amounts} value={amount} onChange={setAmount} />
+      {frequency !== 'once' && (
+        <p role="status">
+          {labels.recurring} <a href={CONTACT_LINKS.email.href}>{CONTACT_LINKS.email.text}</a>.
+        </p>
+      )}
+      <a className="btn btn-primary" href={links[amount]} target="_blank" rel="noopener noreferrer">
+        {amount === 'other' ? labels.enter : `${labels.pay} €${amount}`} · {labels[frequency]}
+      </a>
+    </div>
+  )
 }
 
 function CopyButton({ value, labels }) {
@@ -50,7 +95,7 @@ export default function Support() {
   const page = getPage('support', lang)
   useTitle(page.title, page.description, '/support')
 
-  const sections = ['patreon', 'tribute', 'crypto'].map((id) => getSection(page, id))
+  const sections = ['patreon', 'stripe', 'tribute', 'crypto'].map((id) => getSection(page, id))
 
   return (
     <main>
@@ -70,6 +115,7 @@ export default function Support() {
               <h2>{s.title}</h2>
             </div>
             <Md className="prose" html={s.html} />
+            {s.id === 'stripe' && <StripeThanks labels={page.labels} />}
             {s.id === 'crypto' && (
               <ul className="crypto-list">
                 {CRYPTO_WALLETS.map((w) => (

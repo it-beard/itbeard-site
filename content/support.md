@@ -4,14 +4,26 @@ title:
   en: Thank me
 description:
   be: >-
-    Спосабы падзякаваць Аляксею Картыньніку (АйЦіБарада): Patreon,
-    Tribute любой карткай зь любой краіны і крыптагрошы.
+    Падзякаваць Аляксею Картыньніку (АйЦіБарада) за відэа і падкасты
+    можна праз Patreon, Stripe, Tribute або крыптагрошамі.
   en: >-
-    Ways to thank Aliaksei Kartynnik (ITBeard): Patreon,
-    Tribute with any card from any country, and cryptocurrency.
+    Thank Aliaksei Kartynnik (ITBeard) for his videos and podcasts
+    via Patreon, Stripe, Tribute or cryptocurrency.
 labels:
   copy: { be: Скапіяваць, en: Copy }
   copied: { be: Скапіявана!, en: Copied! }
+  frequency: { be: Як часта, en: Frequency }
+  once: { be: Адзін раз, en: One-time }
+  week: { be: Штотыдзень, en: Weekly }
+  month: { be: Штомесяц, en: Monthly }
+  year: { be: Штогод, en: Yearly }
+  amount: { be: Сума, en: Amount }
+  other: { be: Свая сума, en: Other amount }
+  enter: { be: Увесьці суму ў Stripe, en: Enter amount on Stripe }
+  pay: { be: Падзякаваць, en: Say thanks }
+  recurring:
+    be: Грошы будуць сьпісвацца аўтаматычна. Каб скасаваць рэгулярныя плацяжы, напішыце мне на
+    en: This payment repeats automatically. To cancel, email me at
 ---
 
 <!-- be -->
@@ -21,6 +33,10 @@ labels:
 # Праз Patreon {#patreon}
 
 Можна падзякаваць мне і маім праектам праз [Patreon](https://www.patreon.com/itbeard). Вашая дапамога робіць значны ўнёсак у тое, чым я займаюся, вялікі дзякуй!
+
+# Праз Stripe {#stripe}
+
+Калі вам спадабалася відэа ці выпуск падкасту, тут можна падзякаваць мне за яго. Вашая падтрымка матывуе мяне рабіць новыя выпускі. Дзякуй! 🤗
 
 # Праз Tribute {#tribute}
 
@@ -37,6 +53,10 @@ I work on many different projects: creating videos and podcasts, growing communi
 # Via Patreon {#patreon}
 
 You can thank me and contribute to my projects through [Patreon](https://www.patreon.com/itbeard). Your help makes a meaningful contribution to what I do. Thank you very much!
+
+# Via Stripe {#stripe}
+
+Enjoyed a video or podcast episode? You can say thanks here. Your support keeps me making new episodes. Thank you! 🤗
 
 # Via Tribute {#tribute}
 

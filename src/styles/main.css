@@ -1827,7 +1827,8 @@ body.theme-restore #app {
   font-style: italic;
 }
 
-.video-note + .prose {
+.video-note + .prose,
+.video-embed + .prose {
   margin-top: 24px;
 }
 

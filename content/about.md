@@ -337,6 +337,16 @@ interviews:
     note:
       be: Мікіты, на жаль, ужо няма з намі. Сьветлая табе памяць 🕯️
       en: Mikita, sadly, is no longer with us. May his memory be bright 🕯️
+  also:
+    - lead:
+        be: |
+          А з навейшага — гутарка зь Зьмітром Лукашуком у праграме «Ідэя X» на Еўрарадыё: пра беларускасьць, мову і нацыянальную ідэю.
+        en: |
+          A more recent one is my conversation with Zmicier Lukashuk on Euroradio's "Idea X" programme — about Belarusianness, the language and the national idea.
+      id: wuZLYhgOobg
+      title:
+        be: "АйЦіБарада: Свядома абіраць быць беларусам — у гэтым наша ідэя"
+        en: "ITBeard: consciously choosing to be Belarusian — that is our idea"
   more:
     be: |
       Астатнія размовы сабраныя ў двух плэйлістах:

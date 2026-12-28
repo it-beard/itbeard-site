@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLang } from '../lib/LangContext'
 import { getPage, mdText } from '../lib/content'
@@ -159,22 +159,38 @@ function Timeline({ entries, page, hasTail = false, idPrefix = 'tl' }) {
   )
 }
 
-// «Інтэрв'ю»: the standout conversation embedded + link cards to the playlists
-function InterviewsSection({ interviews }) {
+// one embedded YouTube conversation, with an optional line under it
+function VideoEmbed({ video }) {
   return (
     <>
-      <Md className="prose intro" html={mdText(interviews.intro)} />
       <div className="video-embed">
         <iframe
-          src={`https://www.youtube-nocookie.com/embed/${interviews.featured.id}`}
-          title={interviews.featured.title}
+          src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+          title={video.title}
           allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen
           loading="lazy"
         ></iframe>
       </div>
-      {interviews.featured.note && <p className="video-note">{interviews.featured.note}</p>}
+      {video.note && <p className="video-note">{video.note}</p>}
+    </>
+  )
+}
+
+// «Інтэрв'ю»: the standout conversation embedded, further ones each under
+// their own lead-in line, then link cards to the playlists
+function InterviewsSection({ interviews }) {
+  return (
+    <>
+      <Md className="prose intro" html={mdText(interviews.intro)} />
+      <VideoEmbed video={interviews.featured} />
+      {(interviews.also || []).map((video) => (
+        <Fragment key={video.id}>
+          <Md className="prose intro" html={mdText(video.lead)} />
+          <VideoEmbed video={video} />
+        </Fragment>
+      ))}
       <Md className="prose intro" html={mdText(interviews.more)} />
       <div className="playlist-cards">
         {interviews.playlists.map((p, i) => (

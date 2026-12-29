@@ -302,6 +302,10 @@ title: { be: Бібліятэка, en: Library }
 
 Анталогія беларускай грамадзкай, філасофскай і рэлігійнай думкі XX стагодзьдзя, укладзеная Юрыем Гарбінскім у варшаўскім Інстытуце славістыкі ПАН. Сем храналагічных разьдзелаў, тэксты каля 60 аўтараў — ад Купалы і Багдановіча да эміграцыйных публіцыстаў — зь біяграфічнымі даведкамі. Кніга двухмоўная: тытулы, прадмова і апарат ідуць па-беларуску і па-польску, а на вокладцы стаіць толькі польская назва.
 
+## Чала я не хіліў прад сілай / Nie chyliłem czoła przed mocą {#nie-chylilem-czola-przed-moca}
+
+Лявон Баршчэўскі і Адам Паморскі сабралі ў анталогіі беларускай паэзіі XV–XX стагодзьдзяў творы 70 аўтараў і ананімныя вершы. На разваротах побач ідуць беларускія і польскія тэксты, а некаторыя творы можна прачытаць і на лаціне. Назву даў радок Вацлава Ластоўскага. На польскім тытуле і ў перакладзе Паморскага ён гучыць «Nie chyliłem karku przed mocą», а на вокладцы замест «karku» стаіць «czoła».
+
 ## Бел-чырвона-белы {#biel-cyrvona-biely}
 
 Калектыўная навуковая манаграфія пра гісторыю бел-чырвона-белага сьцяга: вытокі спалучэньня колераў, штандары паўстанцаў 1863–1864 гадоў, біяграфія аўтара сьцяга Клаўдзія Дуж-Душэўскага, Заходняя Беларусь, нямецкія дакументы часоў Другой сусьветнай, эміграцыя і Адраджэньне канца 1980-х. Багата ілюстраванае выданьне; імёны аўтараў у кнізе не пададзеныя.
@@ -1133,6 +1137,10 @@ The second volume of the ByProsvet project: five fairy tales about Belarusian wo
 ## Беларуская думка XX стагоддзя / Myśl białoruska XX wieku {#mysl-bialoruska-xx-wieku}
 
 An anthology of 20th-century Belarusian social, philosophical and religious thought, compiled by Jury Harbinski at the Institute of Slavic Studies of the Polish Academy of Sciences in Warsaw. Seven chronological sections with texts by about 60 authors, from Kupala and Bahdanovič to émigré essayists, each with a short biography. The book is bilingual: the title pages, the preface and the apparatus run in Belarusian and Polish, while the cover carries the Polish title only.
+
+## Чала я не хіліў прад сілай / Nie chyliłem czoła przed mocą {#nie-chylilem-czola-przed-moca}
+
+Liavon Barshcheuski and Adam Pomorski collected work by 70 poets alongside anonymous verse in this anthology of Belarusian poetry from the 15th to the 20th century. Belarusian and Polish texts face each other, with some poems also in Latin. The title comes from a line by Vaclau Lastouski. The Polish title page follows Pomorski’s translation, “Nie chyliłem karku przed mocą”, while the cover replaces “karku” (neck) with “czoła” (forehead).
 
 ## Бел-чырвона-белы {#biel-cyrvona-biely}
 

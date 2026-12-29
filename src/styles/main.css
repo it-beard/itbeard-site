@@ -3000,7 +3000,7 @@ a[href^="lightbox:"] {
 .cover-facts > div {
   padding: 4px 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 16px;
 }
 
 .cover-facts dt {

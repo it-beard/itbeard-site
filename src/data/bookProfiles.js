@@ -587,6 +587,18 @@ export const PROFILES = {
     form: 'anthology',
     aka: ['Гарбінскі', 'Garbiński', 'Myśl białoruska', 'беларуская думка', 'філасофія', 'публіцыстыка', 'Багдановіч'],
   },
+  'nie-chylilem-czola-przed-moca': {
+    genre: ['lyric-poetry', 'classic'],
+    themes: ['belarus', 'literature', 'language', 'poland', 'gdl'],
+    mood: ['lyrical', 'thoughtful'],
+    form: 'anthology',
+    aka: [
+      'Nie chyliłem karku przed mocą', 'Nie chylilem czola przed moca',
+      'Antologia poezji białoruskiej od XV do XX wieku', 'Antologia poezji bialoruskiej',
+      'Анталёгія беларускай паэзіі XV–XX стагодзьдзяў', 'Anthology of Belarusian poetry',
+      'Lawon Barszczeŭski', 'Lawon Barszczeuski', 'Adam Pomorski', 'Biblioteka Białoruska', 'KEW', 'Вроцлаў', 'Wrocław',
+    ],
+  },
   'biel-cyrvona-biely': {
     genre: ['academic', 'illustrated-history'],
     themes: ['flag', 'belarus', 'history', 'uprising-1863', 'ww2', 'exile', 'underground'],

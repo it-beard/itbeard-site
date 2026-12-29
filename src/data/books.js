@@ -292,6 +292,15 @@ const LIBRARY_FACTS = {
   'patajemnaja-spadcyna-1': { year: 2025, publisher: 'ByProsvet', city: 'Варшава', isbn: '978-83-974131-5-3', pages: 120, cover: true },
   'patajemnaja-spadcyna-2': { year: 2025, publisher: 'ByProsvet', city: 'Варшава', isbn: '978-83-974131-6-0', pages: 80, cover: true },
   'mysl-bialoruska-xx-wieku': { year: 1998, publisher: 'Slawistyczny Ośrodek Wydawniczy (Instytut Slawistyki PAN)', city: 'Warszawa', isbn: '83-86619-62-7', pages: 741, cover: true },
+  'nie-chylilem-czola-przed-moca': {
+    year: 2008,
+    publisher: 'Kolegium Europy Wschodniej im. Jana Nowaka-Jeziorańskiego',
+    city: 'Wrocław',
+    translator: 'PL — Katarzyna Bortnowska, Leszek Engelking, Ziemowit Fedecki, Jan Huszcza, Jan Kasprowicz, Jerzy Litwiniuk, Jan Maksymiuk, Seweryn Pollak, Jerzy Pomianowski, Adam Pomorski, Czesław Seniuch, Wiktor Woroszylski · BE — Рыгор Барадулін, Лявон Баршчэўскі, Кастусь Цьвірка, Максім Лужанін, Уладзімір Мархель, Уладзімір Някляеў, Аляксей Зарыцкі',
+    isbn: '978-83-89185-65-5',
+    pages: 640,
+    cover: true,
+  },
   'biel-cyrvona-biely': { year: 2024, publisher: 'Кнігаўка (Янушкевіч)', city: 'Варшава', isbn: '978-83-970292-6-2', pages: 308, cover: true },
   'irdorath-bestiarium': { year: 2026, publisher: 'Irdorath (самвыдат гурта)', isbn: '978-83-980074-1-2', pages: 80, cover: true },
   'barsceuski-sliachcic-zavalnia': { year: 2024, publisher: 'Папуры', city: 'Мінск', translator: 'Мікола Хаўстовіч', isbn: '978-985-15-5592-1', pages: 360, cover: true },
@@ -421,6 +430,7 @@ const LIBRARY_FACTS = {
 // The main language (`lang`) decides where the book stands; these only get marked and filtered.
 const ALSO_IN = {
   'mysl-bialoruska-xx-wieku': ['pl'],
+  'nie-chylilem-czola-przed-moca': ['pl'],
   'galczynski-vulica-sarlatanau': ['pl'],
   'harady-bielarusi-na-pastoukach': ['en'],
   'irdorath-bestiarium': ['en'],
@@ -547,7 +557,7 @@ const ADDED = {
     'mielez-podych-navalnicy',
   ],
   '2026-12-24': ['rowling-hary-poter-5'],
-  '2026-12-29': ['latyshkevich-vek-pesen'],
+  '2026-12-29': ['latyshkevich-vek-pesen', 'nie-chylilem-czola-przed-moca'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -825,6 +835,7 @@ const BOOKS = [
   book('mielez-podych-navalnicy', 'Іван Мележ', 'Подых навальніцы', 'be', 'fiction', '#1c1b1a', '#e6d6b0', 3),
   volume('rowling-hary-poter-5', 'Дж. К. Роўлінг', 'Гары Потэр і Ордэн Фенікса', 'be', 'sf', 'Гары Потэр', 5, 3),
   book('latyshkevich-vek-pesen', 'Маргарыта Латышкевіч', 'Век песень', 'be', 'sf', '#1d1f26', '#d9a441', 3),
+  book('nie-chylilem-czola-przed-moca', 'Лявон Баршчэўскі, Адам Паморскі', 'Чала я не хіліў прад сілай / Nie chyliłem czoła przed mocą', 'be', 'poetry', '#f4f0e9', '#a22b2e', 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

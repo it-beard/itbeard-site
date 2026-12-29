@@ -68,6 +68,13 @@ export const PROFILES = {
     form: 'novel',
     aka: ['Латышкевіч', 'вугераўскі эпас', 'Донай'],
   },
+  'latyshkevich-vek-pesen': {
+    genre: ['epic-fantasy'],
+    themes: ['magic', 'music', 'folklore', 'heroes'],
+    mood: ['epic', 'lyrical'],
+    form: 'novella',
+    aka: ['Вугера', 'вугераўскі эпас', 'Вершнікі на дарозе', 'Лісіны пярсцёнак', 'Vek pesen', 'The Age of Songs'],
+  },
   'bychkouski-dzieci-silmaryliona': {
     genre: ['science-fiction'],
     themes: ['space', 'far-future', 'minsk', 'belarus'],

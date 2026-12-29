@@ -225,6 +225,7 @@ const LIBRARY_FACTS = {
   'liu-deaths-end': { year: 2018, publisher: 'fanzon', city: 'Москва', translator: 'Ольга Глушкова, Дмитрий Накамура', isbn: '978-5-04-091564-4', pages: 688, cover: true },
   'kaku-future-of-humanity': { year: 2019, publisher: 'Альпина нон-фикшн', city: 'Москва', translator: 'Наталья Лисова', isbn: '978-5-00139-053-4', pages: 464, cover: true },
   'latyshkevich-vek-ludzej': { year: 2025, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-6164-9', pages: 924, printRun: 2000, cover: true },
+  'latyshkevich-vek-pesen': { year: 2026, publisher: 'Папуры', city: 'Мінск', isbn: '978-985-15-6315-5', pages: 532, cover: true },
   'bychkouski-dzieci-silmaryliona': { year: 2022, publisher: 'Галіяфы', city: 'Мінск', isbn: '978-985-7209-91-0', pages: 214, cover: true },
   'shukanau-pentakvantar-1': { year: 2025, publisher: 'Gutenberg Publisher', city: 'Кракаў', isbn: '978-83-68016-56-7', pages: 352, cover: true },
   'shukanau-pentakvantar-2': { year: 2025, publisher: 'Gutenberg Publisher', city: 'Кракаў', isbn: '978-83-68016-57-4', pages: 288, cover: true },
@@ -546,6 +547,7 @@ const ADDED = {
     'mielez-podych-navalnicy',
   ],
   '2026-12-24': ['rowling-hary-poter-5'],
+  '2026-12-29': ['latyshkevich-vek-pesen'],
 }
 const ADDED_ON = Object.fromEntries(Object.entries(ADDED).flatMap(([day, ids]) => ids.map((id) => [id, day])))
 
@@ -822,6 +824,7 @@ const BOOKS = [
   book('alexievich-u-vajny-nie-zanocy-tvar', 'Святлана Алексіевіч', 'У вайны не жаночы твар', 'be', ['nonfic', 'history'], '#f1efec', '#141414', 3),
   book('mielez-podych-navalnicy', 'Іван Мележ', 'Подых навальніцы', 'be', 'fiction', '#1c1b1a', '#e6d6b0', 3),
   volume('rowling-hary-poter-5', 'Дж. К. Роўлінг', 'Гары Потэр і Ордэн Фенікса', 'be', 'sf', 'Гары Потэр', 5, 3),
+  book('latyshkevich-vek-pesen', 'Маргарыта Латышкевіч', 'Век песень', 'be', 'sf', '#1d1f26', '#d9a441', 3),
 ]
 
 // Default order of the library: by language, and within a language the series first

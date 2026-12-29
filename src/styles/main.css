@@ -3143,8 +3143,8 @@ a[href^="lightbox:"] {
   }
 
   /* leave the top-right corner to the ✕ */
-  .cover-view-info {
-    padding-right: 30px;
+  .cover-view-head .cover-overline {
+    padding-right: 34px;
   }
 
   .cover-view-scroll {

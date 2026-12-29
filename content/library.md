@@ -34,6 +34,10 @@ title: { be: Бібліятэка, en: Library }
 
 Міфалагічнае фэнтэзі: пад адной вокладкай сабраныя ўсе чатыры часткі вугераўскага эпасу, дзе беларуская міфалогія спалучаная са скандынаўскай. Донай, прыёмны сын аднаго з уладароў княства, апынаецца на мяжы людскога і чароўнага сьветаў. Выданьне зь ілюстрацыямі Алены Ткачовай і арнаментам на зрэзе блоку, падрыхтаванае разам з выдавецтвам «Тэхналогія».
 
+## Век песень {#latyshkevich-vek-pesen}
+
+У народу Курганоў нават песьня можа быць зброяй. У сямі аповесьцях са сьвету Вугеры Маргарыта Латышкевіч расказвае, што адбывалася да падзей рамана «Век людзей» і пасьля яго фіналу. Абедзьве кнігі праілюстравала Алена Ткачова.
+
 ## Дзеці Сільмарыліёна {#bychkouski-dzieci-silmaryliona}
 
 Кніга фантастычнай прозы: загалоўная аповесьць пра трансгалактычны лайнер «Сільмарыліён», гаспадары якога зьбіраюць зьвесткі пра зьніклыя народы Сусьвету, і гісторыка Тамаша, што трапляе да забытых нашчадкаў жыхароў Новага Мінску. Дапаўняюць яе апавяданьні, сярод іх «Людзі і вароны». Цьвёрдая вокладка, 214 старонак.
@@ -861,6 +865,10 @@ A popular-science book by the theoretical physicist on how humanity might leave 
 ## Век людзей {#latyshkevich-vek-ludzej}
 
 All four parts of the author's mythological-fantasy Vuhier epic in one volume, blending Belarusian and Scandinavian myth. Donai, the foster son of one of the principality's rulers, finds himself on the border between the human world and the enchanted one. Illustrated by Alena Tkachova, with an ornament printed on the page edges; made jointly with the Tekhnalohiya publishers.
+
+## Век песень {#latyshkevich-vek-pesen}
+
+Among the Kurgan people, even a song can be a weapon. In seven novellas set in the world of Vuhiera, Marharyta Latyshkevich tells what happened before the events of her novel «Век людзей» (The Age of Humans) and after its final chapter. Alena Tkachova illustrated both books.
 
 ## Дзеці Сільмарыліёна {#bychkouski-dzieci-silmaryliona}
 
